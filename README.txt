@@ -1,9 +1,22 @@
-Wurm HUD Remastered 0.10.10
+Wurm HUD Remastered 0.10.11
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.10.11
+
+Published versions from 0.6.0 through 0.10.4 can update directly to
+0.10.11 using the compatibility download. Enter the game once after the
+update. The next startup with updates enabled adopts the fixed JAR name.
+
+Version 0.10.10 selects wurm-hud-remastered.zip automatically. This is
+also the manual download for everyone, including players on 0.3.29,
+0.4.3 and 0.4.10, which predate automatic updates.
+
+The new startup window shows both versions on one line and removes the
+text size buttons. You will see it on launches after installation.
 
 CHANGED IN 0.10.10
 
@@ -565,6 +578,8 @@ Download: https://github.com/chamomilo/wurm-hud-remastered/releases/latest
 4. When manually upgrading from 0.10.4, remove the superseded
    mods/wurm-hud-remastered/wurm-hud-remastered-0.10.4.jar. For a build from
    0.10.5 through 0.10.7 remove its corresponding versioned JAR. Keep saved data.
+   For earlier manual upgrades remove the JAR matching the old version
+   (for example wurm-hud-remastered-0.4.10.jar) from that same folder.
    Future versions replace wurm-hud-remastered.jar at the same path.
 5. Start through Client Mod Launcher. Open Main menu > Wurm HUD Remastered.
    Module switches apply after a COMPLETE client restart. Check your existing
