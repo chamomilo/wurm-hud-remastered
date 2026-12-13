@@ -1,9 +1,24 @@
-Wurm HUD Remastered 0.10.9
+Wurm HUD Remastered 0.10.10
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.10.10
+
+Older automatic updaters can download this transition release. Let the game
+reach the HUD. On the next startup with automatic updates enabled, Remastered
+switches to the fixed JAR name. It keeps existing settings and compares the
+numeric parts of the GitHub release tag for future updates.
+
+For manual installation use only wurm-hud-remastered.zip. The versioned ZIP
+is for older automatic updaters. The unpublished 0.10.8 build requires a
+manual update because it used a different internal layout.
+
+Inventory and Character keep new icons while the renderer uploads them.
+Huge shod clubs, backpacks and dragon armour use their reviewed artwork.
+Piles of garlic use a basket. Missing material colours retain base artwork.
 
 CHANGED IN 0.10.9
 
@@ -13,9 +28,7 @@ the mod and use a private namespace, independent of other mods' UI libraries.
 The icon catalog adds 289 world-object families and removes 550 after
 review. It now contains 882 item and 1,877 world-object families.
 
-The installation archive keeps the name wurm-hud-remastered.zip. Install
-this release manually when upgrading from 0.10.8. The updated startup checker
-recognizes both the fixed name and older versioned names.
+This release introduced the fixed archive name wurm-hud-remastered.zip.
 
 CHANGED IN 0.10.8
 
@@ -549,8 +562,9 @@ Download: https://github.com/chamomilo/wurm-hud-remastered/releases/latest
    Preserve their folders and saved data. Avatar2 stays a separate mod.
 3. Extract wurm-hud-remastered.zip into WurmLauncher, merging mods and
    replacing the Remastered descriptor and JAR if present.
-4. On the first upgrade from 0.10.7, manually remove the superseded
-   mods/wurm-hud-remastered/wurm-hud-remastered-0.10.7.jar. Keep saved data.
+4. When manually upgrading from 0.10.4, remove the superseded
+   mods/wurm-hud-remastered/wurm-hud-remastered-0.10.4.jar. For a build from
+   0.10.5 through 0.10.7 remove its corresponding versioned JAR. Keep saved data.
    Future versions replace wurm-hud-remastered.jar at the same path.
 5. Start through Client Mod Launcher. Open Main menu > Wurm HUD Remastered.
    Module switches apply after a COMPLETE client restart. Check your existing

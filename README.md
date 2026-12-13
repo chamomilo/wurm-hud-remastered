@@ -1,7 +1,21 @@
-# Wurm HUD Remastered 0.10.9
+# Wurm HUD Remastered 0.10.10
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.10.10
+
+- Automatic updates from 0.10.4 use a one-time compatibility download.
+  Let the game reach the HUD. At the next startup with updates enabled,
+  the updater switches to the fixed JAR name and keeps your settings.
+  Future checks compare the numeric version in the release tag.
+- For manual installation, download only `wurm-hud-remastered.zip`.
+  The versioned ZIP is for older automatic updaters. The unpublished 0.10.8
+  build requires a manual update because it used a different internal layout.
+- Inventory and Character now keep newly prepared icons while the renderer
+  uploads them. This restores the reviewed artwork for items such as huge
+  shod clubs, backpacks and dragon armour. Piles of garlic use the basket
+  artwork. Items without a material colour use their base artwork.
 
 ## Changes in 0.10.9
 
@@ -9,9 +23,7 @@ local settings page and one product version.
   the mod and use a private namespace, independent of other mods' UI libraries.
 - The icon catalogue adds 289 world-object families and removes 550 after
   review. It now contains 882 item and 1,877 world-object families.
-- Install this release manually when upgrading from 0.10.4 through 0.10.8.
-  The archive now keeps the name `wurm-hud-remastered.zip`, and the startup
-  checker recognizes both the fixed name and older versioned names.
+- This release introduced the fixed archive name `wurm-hud-remastered.zip`.
 
 ## Changes in 0.10.8
 
@@ -419,7 +431,7 @@ required. Close the entire game client and WurmLauncher before installation.
    Preserve their folders and user data; renamed descriptor settings are read.
 3. Extract wurm-hud-remastered.zip into WurmLauncher, merging mods and
    replacing the Remastered descriptor and JAR if present.
-4. If upgrading from the previous public release, manually remove
+4. When manually upgrading from 0.10.4, remove
    `mods/wurm-hud-remastered/wurm-hud-remastered-0.10.4.jar` once. For a
    0.10.5, 0.10.6 or 0.10.7 build, remove its corresponding versioned JAR
    in the same folder. Keep `wurm-hud-remastered.jar` and all saved data.
