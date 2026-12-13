@@ -1,7 +1,22 @@
-# Wurm HUD Remastered 0.10.14
+# Wurm HUD Remastered 0.10.15
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.10.15
+
+- The updater waits for Wurm to release its files. If installation or
+  rollback fails, it stops without relaunching the client. A failed
+  rollback no longer blocks the next check for updates.
+- Leaving the launcher before HUD initialization, including a Steam login
+  error after the mods have loaded, no longer counts as a failed HUD start.
+- Both version numbers share one line. A rollback shows the actual backup
+  version.
+
+If an older updater keeps restarting, click **Skip update**, then close
+Wurm and its launcher. Extract `wurm-hud-remastered.zip` into `WurmLauncher`
+and replace the descriptor and JAR. Keep your settings and saved data.
+Start Wurm from Steam and enter the game once.
 
 ## Changes in 0.10.14
 
