@@ -1,9 +1,58 @@
-Wurm HUD Remastered 0.10.4
+Wurm HUD Remastered 0.10.9
 
-Ten selectable Wurm Unlimited client components in one installation.
+Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.10.9
+
+Remastered brings its own controls, fonts and textures. They update with
+the mod and use a private namespace, independent of other mods' UI libraries.
+
+The icon catalog adds 289 world-object families and removes 550 after
+review. It now contains 882 item and 1,877 world-object families.
+
+The installation archive keeps the name wurm-hud-remastered.zip. Install
+this release manually when upgrading from 0.10.8. The updated startup checker
+recognizes both the fixed name and older versioned names.
+
+CHANGED IN 0.10.8
+
+Waypointer releases objects that leave view while keeping saved marks.
+Containers rebuild affected groups once per batch of item changes.
+Inventory search reuses results until the query or inventory view changes.
+
+CHANGED IN 0.10.7
+
+Build Menu Cooking requests the native result for the selected tool and
+ingredient. Place a knife in Tool store and meat in Material store to see
+the server's dicing action.
+
+Adding an unfinished bridge section selects its exact recipe and uses the
+remaining materials reported by the server.
+
+Left-click the loading background to advance the slideshow. Cathedral at
+Draynor Village by Spyrian on Infinity 6 (Sklotopolis) shows the exterior
+and interior consecutively, for 2.5 seconds each.
+
+CHANGED IN 0.10.6
+
+Vanilla Build, next to Wiki, opens Wurm's original crafting window. The
+Remastered Build Menu retains the selected recipe and material stores.
+
+Gemcutter requires 0.20 kg of Rift crystal. The displayed requirement and
+auto-pickup use the same weight.
+
+Quick Turn keeps the drawbar on the wagon's centerline through turns and
+after leaving a cave. The drawbar still follows terrain and bridge slopes.
+
+CHANGED IN 0.10.5
+
+Quick Turn uses the native wagon and camera positions in caves, including
+the eye position used for third-person orbit. The articulated drawbar follows
+terrain or bridge support and stays stable when the hitched animals change pose
+on level ground.
 
 CHANGED IN 0.10.4
 
@@ -494,21 +543,28 @@ Download: https://github.com/chamomilo/wurm-hud-remastered/releases/latest
    alarms, camera state and mod settings outside the installation directory.
 2. Disable duplicate standalone loader descriptors by renaming .properties to
    .properties.disabled: WU-third_person_view, alarmclock, armor-material-colors,
-   highres-hud, highres-startup, keybinder, wurm-highres, wurm-waypointer and
-   wurm-vehicles-quick-turn.
+   highres-hud, highres-startup, keybinder, wurm-highres, wurm-waypointer,
+   wurm-vehicles-quick-turn and connectionfix.
    Keep predecessor standalone healthbar/selectbar/fighting HUD disabled too.
    Preserve their folders and saved data. Avatar2 stays a separate mod.
-3. Extract wurm-hud-remastered-0.10.2.zip into WurmLauncher, merging mods and
-   replacing the Remastered descriptor. It selects the new versioned JAR.
-4. Start through Client Mod Launcher. Open Main menu > Wurm HUD Remastered.
+3. Extract wurm-hud-remastered.zip into WurmLauncher, merging mods and
+   replacing the Remastered descriptor and JAR if present.
+4. On the first upgrade from 0.10.7, manually remove the superseded
+   mods/wurm-hud-remastered/wurm-hud-remastered-0.10.7.jar. Keep saved data.
+   Future versions replace wurm-hud-remastered.jar at the same path.
+5. Start through Client Mod Launcher. Open Main menu > Wurm HUD Remastered.
    Module switches apply after a COMPLETE client restart. Check your existing
-   data before deleting any backup or old versioned JAR.
+   data before deleting any backup.
+
+Connection Fix is enabled by default. When the server closes the TCP
+connection, the client uses its normal disconnect handling. The switch is
+under Modules in Remastered settings.
 
 The ZIP contains exactly three files:
 
     README.txt
     mods/wurm-hud-remastered.properties
-    mods/wurm-hud-remastered/wurm-hud-remastered-0.10.2.jar
+    mods/wurm-hud-remastered/wurm-hud-remastered.jar
 
 One JAR contains all code, enabled modules' resource packs and the pinned
 high-res UI SDK. No research, scripts, logs, screenshots, loose assets,
@@ -541,8 +597,10 @@ THE INCLUDED COMPONENTS
 - High-res Icons: the reviewed integrated item-icon pack.
 - Material Colors: the supported material palettes and masks; SkloGraphics
   retains unrelated lighting, shaders and world effects.
-- Startup Screen: the seventeen-screen loading collection and credited artwork.
+- Startup Screen: the nineteen-screen loading collection and credited artwork.
 - Quick Turn: responsive cart/wagon visual steering, hitch/rider/particle follow.
+- Launcher compatibility: integration with Sklo Launcher.
+- Connection Fix: native disconnect handling when the server closes the connection.
 
 Settings are on the local shared page; user data retains its legacy paths.
 Recent integrated changes also include the startup update progress window,

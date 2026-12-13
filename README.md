@@ -1,7 +1,47 @@
-# Wurm HUD Remastered 0.10.4
+# Wurm HUD Remastered 0.10.9
 
-Ten selectable Wurm Unlimited client components in one installation, with one
+Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.10.9
+
+- Remastered brings its own controls, fonts and textures. They update with
+  the mod and use a private namespace, independent of other mods' UI libraries.
+- The icon catalogue adds 289 world-object families and removes 550 after
+  review. It now contains 882 item and 1,877 world-object families.
+- Install this release manually when upgrading from 0.10.4 through 0.10.8.
+  The archive now keeps the name `wurm-hud-remastered.zip`, and the startup
+  checker recognizes both the fixed name and older versioned names.
+
+## Changes in 0.10.8
+
+- Waypointer releases objects that leave view while keeping saved marks.
+- Containers rebuild affected groups once per batch of item changes.
+- Inventory search reuses results until the query or inventory view changes.
+
+## Changes in 0.10.7
+
+- **Cooking** in Build Menu shows the native result for the selected tool and
+  ingredient. Adding an unfinished bridge section selects its exact recipe.
+- Left-click the loading background to advance. The Cathedral at Draynor
+  Village by Spyrian shows the exterior and interior consecutively for 2.5
+  seconds each.
+
+## Changes in 0.10.6
+
+- **Vanilla Build**, next to **Wiki**, opens Wurm's original crafting window.
+  The Remastered Build Menu retains the selected recipe and material stores.
+- Gemcutter requires 0.20 kg of Rift crystal. The displayed requirement and
+  auto-pickup use the same weight.
+- Quick Turn keeps the drawbar on the wagon's centerline through turns and
+  after leaving a cave. The drawbar still follows terrain and bridge slopes.
+
+## Changes in 0.10.5
+
+- Quick Turn uses the native wagon and camera positions in caves, including
+  the eye position used for third-person orbit.
+- The articulated drawbar follows terrain or bridge support and stays stable
+  when the hitched animals change pose on level ground.
 
 ## Changes in 0.10.4
 
@@ -359,7 +399,7 @@ local settings page and one product version.
 This release also includes compact server forms and automatic scrollbar hiding,
 blank skill-card fixes, the Metal altar caption, the compact bulk transfer form,
 SkloGraphics expanded cave-buffer support, and the Timers menu mapping to Alarm
-Clock. Keybinder, crafting, Waypointer, native camera behavior and the seventeen
+Clock. Keybinder, crafting, Waypointer, native camera behavior and the nineteen
 startup screens retain the integrated updates described in the sections below.
 
 [Download the latest ZIP](https://github.com/chamomilo/wurm-hud-remastered/releases/latest)
@@ -373,22 +413,26 @@ required. Close the entire game client and WurmLauncher before installation.
    For existing Keybinder users, follow the migration instructions below.
 2. Rename old standalone loader descriptors from .properties to
    .properties.disabled: WU-third_person_view, alarmclock, armor-material-colors,
-   highres-hud, highres-startup, keybinder, wurm-highres, wurm-waypointer and
-   wurm-vehicles-quick-turn.
+   highres-hud, highres-startup, keybinder, wurm-highres, wurm-waypointer,
+   wurm-vehicles-quick-turn and connectionfix.
    Keep predecessor standalone healthbar/selectbar/fighting HUD disabled too.
    Preserve their folders and user data; renamed descriptor settings are read.
-3. Extract wurm-hud-remastered-0.10.2.zip into WurmLauncher, merging mods and
-   replacing the Remastered descriptor if present.
-4. Start through Client Mod Launcher. For a previous Remastered installation,
-   the replaced descriptor selects the new versioned JAR.
+3. Extract wurm-hud-remastered.zip into WurmLauncher, merging mods and
+   replacing the Remastered descriptor and JAR if present.
+4. If upgrading from the previous public release, manually remove
+   `mods/wurm-hud-remastered/wurm-hud-remastered-0.10.4.jar` once. For a
+   0.10.5, 0.10.6 or 0.10.7 build, remove its corresponding versioned JAR
+   in the same folder. Keep `wurm-hud-remastered.jar` and all saved data.
+   The fixed JAR name is already in use in 0.10.8.
+5. Start through Client Mod Launcher.
 
 The ZIP contains exactly three files:
 
     README.txt
     mods/wurm-hud-remastered.properties
-    mods/wurm-hud-remastered/wurm-hud-remastered-0.10.2.jar
+    mods/wurm-hud-remastered/wurm-hud-remastered.jar
 
-One JAR contains all ten components' code and their bundled resources.
+One JAR contains all eleven components' code and their bundled resources.
 Resource activation follows each component's switch. Existing user files keep
 their legacy locations. No saved bindings, waypoints, alarms or overrides are
 included. Avatar2 remains a separate mod.
@@ -456,7 +500,7 @@ HUD is ready. Existing component-specific language coverage is preserved.
 
 Shared client integration delivers server events to observers before display filters. Examine metadata is tied to its outgoing request, exact target and recipient; an unrelated vehicle response cannot modify a selected creature. Managed wheel bindings, camera zoom and map/portrait scrolling have explicit ownership. Module switches still require a full restart.
 
-Module switches, including Launcher compatibility and Quick Turn, precede the
+Module switches, including Launcher compatibility, Quick Turn and Connection Fix, precede the
 enabled components' settings.
 All modules default to enabled. Module switches apply after a complete client
 restart; a disabled module is not constructed and installs no hooks. Other
@@ -473,9 +517,9 @@ Waypoint and keybind data retain their existing separate files and custom paths.
 Native client data, binary map caches, diagnostic exports and launcher snapshots
 retain their own data formats; they are not additional settings files.
 
-Settings and language are local. Remastered includes no updater, release-check
-client or update catalogue. Existing network-backed feature functions, such as
-Waypointer's map feeds, remain part of those features.
+Settings and language are local. With automatic updates enabled, Remastered
+checks GitHub for a new stable release at startup. Features such as Waypointer
+also use the network to retrieve map data.
 
 ## Cumulative component guide
 
@@ -563,7 +607,7 @@ Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
   and lists current influencing factors. Status identifies calculation inputs.
 - Enabled Remastered windows override overlapping SkloGraphics presentation.
   Chat and Events retain native channel models, history, input and saved bounds.
-  Compatibility includes an older shared UI SDK loaded by another mod first.
+  Remastered controls and assets come from the UI embedded in its own JAR.
 - Native offscreen-buffer cleanup retires each GPU allocation once, including
   when Offscreen and FBO finalizers run in different GC cycles. It preserves
   shared scene-depth textures and the separate texture/renderbuffer namespaces.
@@ -682,8 +726,8 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 3,020 reviewed artwork families (882 item and
-2,138 world-object families), each at 64/32/16 px with approved material masks.
+The runtime catalogue includes 2,759 reviewed artwork families (882 item and
+1,877 world-object families), each at 64/32/16 px with the applicable material masks.
 Exact native metadata selects the artwork; ambiguous or unavailable matches
 retain the existing icon. New artwork continues in the separate development
 library. Masters, source references and unfinished masks are excluded from ZIPs.
@@ -716,7 +760,7 @@ Compared with the standalone baseline: [Startup Screen v0.5.2](https://github.co
 Illustrated 1920 x 1080 JPEG loading screens retain the native loading text,
 progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain supported.
 
-- The seventeen-screen collection includes credited Sklotopolis scenes:
+- The nineteen-image collection includes credited Sklotopolis scenes:
   A Day of Climbing (FlpSilva), Avallone Docks (Encode), and A Fine Work (Mlemow),
   whose pinto horse looks into the dug pit, plus Need a brew ? (Wolfbane),
   showing a copper-still cellar. Troll King Slayer (Cudlekinz) adds an arena
@@ -724,10 +768,16 @@ progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain 
   Silverlake sermons at Revival event (Opene/Sklotopolis) preserves the Revival
   congregation after removing the source screenshot's interface. Death
   (Red Leaf | Sklotopolis) uses a deep abyss, layered clouds and falling fragments.
+  Cathedral at Draynor Village (Spyrian, Infinity 6 server of Sklotopolis) shows
+  the exterior and interior consecutively.
   Titles and source credits are on the images and preserved with the
   embedded collection.
-- Choose a fixed named screen or Random. Random starts with a never-shown or
-  least-recently-shown usable image. Subsequent five-second slides exclude images
+- Choose a named screen or Random. Left-click the loading background to
+  advance without waiting for the timer. The cathedral views get 2.5 seconds
+  each and stay together. Selecting the cathedral by name holds on its interior
+  after the first transition. Other named scenes stay fixed. Random starts with a
+  never-shown or least-recently-shown usable image. Subsequent slides normally get
+  five seconds and exclude images
   shown this loading session, then prefer those not shown on today's local date.
   If needed, today's images return; after exhausting the session, its flags reset
   and rotation continues. Reconnect begins a new loading session. The common
@@ -742,8 +792,8 @@ startup image directory is needed.
 Compact PNG artwork keeps source alpha and window opacity. The pin is
 256 x 234, the clock and compass layers are 256 x 256, and shared
 material tiles repeat at 128 x 128. Native frames, buttons and icon
-atlas geometry are preserved. Other PNGs use lossless compression;
-the seventeen Full HD loading screens retain baseline JPEG encoding.
+atlas geometry are preserved. Other PNGs use lossless compression.
+The nineteen Full HD loading images use baseline JPEG encoding.
 
 ### Quick Turn
 
@@ -756,11 +806,19 @@ Legacy numeric tuning is read, while the Remastered switch owns startup enableme
 The existing vqt status/on/off commands remain temporary session controls and are
 available in Keybinder with localized captions. Disable the standalone descriptor.
 
+### Connection Fix
+
+Connection Fix is on by default. When the server closes the TCP connection,
+Remastered sends that event through Wurm's normal disconnect handling. The
+Connection Fix switch takes effect after a complete client restart. If present,
+rename `mods/connectionfix.properties` to `connectionfix.properties.disabled`
+before starting the suite.
+
 ## Validation and source
 
 The release build checks component regressions, native UI/input/layout probes,
 four-language layouts, geometry, resource bytes and activation isolation. It
-also runs twenty-three fresh packaged shared-loader scenarios and the complete
+also runs fresh packaged shared-loader scenarios and the complete
 actual ModLoader lifecycle with all components enabled and all disabled.
 The SDK is pinned to high-res UI 0.4.15 and embedded exactly once, retaining
 font and component notices. The ZIP whitelist is checked against all three files.
@@ -779,8 +837,8 @@ Live GPU rendering and server gameplay require manual verification in the game.
 
 Enabled Remastered interfaces take priority over overlapping SkloGraphics UI.
 SkloGraphics remains responsible for other interfaces and world rendering.
-Compatibility is checked against the supplied skloGraphics (3).zip in both hook
-orders, including an older shared UI SDK loaded first. Native IDs, inventory
+Remastered ownership is checked with the supplied SkloGraphics in both hook
+orders using only the embedded Remastered UI. Native IDs, inventory
 models, chat history/input and server form answers are retained.
 
 K and the Skills menu open the Remastered skill browser. Build skill help opens

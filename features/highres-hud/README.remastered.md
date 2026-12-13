@@ -77,8 +77,8 @@ Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
 - Remastered owns the windows it replaces when SkloGraphics is also installed.
   Character, Skills, Chat, Events, Menu, Rename and Journal use the Remastered
   presentation while retaining native models, input, history and saved state.
-  Unrelated SkloGraphics features remain available. Compatibility covers either
-  hook order and an older shared high-res UI SDK loaded first.
+  Unrelated SkloGraphics features remain available. Remastered uses its own
+  embedded controls and resources in both hook orders.
 - Mod-authored interface text supports English, Brazilian Portuguese, German
   and Russian, including skill explanations and generated calculation labels.
   Original external Wiki excerpts keep their source language.

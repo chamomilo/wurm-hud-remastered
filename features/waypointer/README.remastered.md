@@ -5,6 +5,21 @@ affected by incoming tile data. Every second it also checks a 7 × 7 area
 around each loaded player and the tile under each loaded creature, including
 neighboring tiles needed to render local changes.
 
+## Server maps and preferences
+
+The full map (`M`) and mini-map use the surface provided by Mythmoor Prime's
+Server Packs archive. While Prime's archive downloads, and on worlds without a
+supported surface, both maps show received terrain near the player and leave unexplored tiles dark. The
+explored terrain is stored locally under the map cache for the verified
+endpoint and world. A session without a verified endpoint still has a map and
+starts with an empty exploration history.
+
+Waypointer options and mini-map preferences are saved by verified endpoint and
+world. Existing global settings remain available outside a server session.
+New server profiles use feature defaults and retain the configured locations
+of existing data until overridden. Remastered's UI language and module switches
+continue to apply to the whole client.
+
 ## Remastered 0.9.4
 
 Surface navigation lines stay visible through trees and shrubs, with terrain

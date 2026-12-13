@@ -12,9 +12,10 @@ Boats, ridden creatures, dragged carts and passenger-only seats are excluded.
 Legacy numeric tuning is read; the Remastered switch controls startup enablement.
 
 The covered wagon, large cart, creature transporter and ship transporter fit
-their displayed body to local terrain or bridge deck samples. A short flexible
-section at the frame connects the body to the rigid drawbar. Its outer end
-follows the hitched animals' displayed ground poses and occupied row positions.
+their displayed body to surface terrain or bridge deck samples. A short flexible
+section at the frame connects the body to the rigid drawbar. The drawbar stays
+on the chassis centerline and follows the terrain or bridge at the team's
+hitch positions, projected along the chassis heading.
 Unhitched drawbars follow the body. The small cart retains its original
 presentation. The edit runs in the native draw paths and uses the existing
 vehicle meshes, including their materials and wheel animation.
@@ -23,6 +24,8 @@ The driver's view on these vehicles starts ahead of the chassis and above the
 drawbar attachment. The eye follows the fitted chassis through turns and slopes,
 while mouse look stays independent. Third-person orbit uses the same eye as its
 origin. Passenger, small cart and free camera views retain their existing behavior.
+Underground, Quick Turn uses the native chassis, drawbar and camera poses with
+its usual heading correction.
 
 The Quick Turn test task accepts `-PvehicleGeometryPacks=<WurmLauncher/packs>`
 for the installed model fixtures and
