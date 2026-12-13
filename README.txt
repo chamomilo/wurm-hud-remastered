@@ -1,9 +1,20 @@
-Wurm HUD Remastered 0.10.13
+Wurm HUD Remastered 0.10.14
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.10.14
+
+High-res Icons adds 278 item icon families. The catalogue contains 1,160
+item and 1,877 world-object families with 16, 32 and 64 px artwork.
+
+All five shield designs now face forward. The medium shield's gold inlay
+keeps its colour when the wood or metal is tinted.
+
+The cookbook uses the new artwork in 122 recipe rows whose labels differ
+from the item names.
 
 CHANGED IN 0.10.13
 

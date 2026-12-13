@@ -1,7 +1,16 @@
-# Wurm HUD Remastered 0.10.13
+# Wurm HUD Remastered 0.10.14
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.10.14
+
+- High-res Icons adds 278 item icon families. The catalogue now has 1,160 item
+  and 1,877 world-object families, each with 16, 32 and 64 px artwork.
+- All five shield designs now face forward. The gold inlay on the medium
+  shield keeps its colour when the wood or metal is tinted.
+- The cookbook now selects the new icons for 122 recipe rows whose labels
+  differ from the item names.
 
 ## Changes in 0.10.13
 
