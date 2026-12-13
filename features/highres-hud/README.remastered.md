@@ -85,7 +85,9 @@ Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
 - Pin any carried inventory or equipment item, including nested bag contents,
   through Pin to HUD in its normal context menu. One left click activates the
   exact item as a tool; a double click opens a container. Right click keeps its
-  native actions and adds Unpin from HUD and the 70/44 px size choice.
+  native actions and adds Unpin from HUD, Small (44 px) and Medium (70 px).
+  Large (102 px) uses the matching 64 px catalogue icon at 96 px inside
+  the frame. Items with only a stock or older 32 px icon omit Large.
 - Pins can be dragged and retain item IDs, sizes and positions per server and
   character. Unavailable items keep their saved shortcut. The actual active
   tool has a green inner outline, a clockwise travelling bright segment, a lower

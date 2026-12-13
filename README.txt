@@ -1,9 +1,20 @@
-Wurm HUD Remastered 0.10.12
+Wurm HUD Remastered 0.10.13
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.10.13
+
+Right-click a pinned item to choose Small (44 px) or Medium (70 px).
+Large (102 px) is available for items with a matching high-resolution
+catalogue icon. Existing Standard pins keep their size as Medium.
+Each pin remembers its own size after a restart.
+
+The updater reserves a separate row for the installed and new versions.
+An older installed updater draws its own window during the download.
+On 0.10.10 or earlier, the old text size buttons can still appear once.
 
 CHANGED IN 0.10.12
 

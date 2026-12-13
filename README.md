@@ -1,7 +1,17 @@
-# Wurm HUD Remastered 0.10.12
+# Wurm HUD Remastered 0.10.13
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.10.13
+
+- Right-click a pinned item to choose **Small**, **Medium** or, when the
+  item has a matching high-resolution icon, **Large**. Medium keeps the
+  former Standard size. Each pin remembers its own size after a restart.
+- The updater reserves a separate row for both versions so the progress
+  bar can repaint without clipping the text. The installed version draws
+  the download window. Clients on 0.10.10 or earlier can still show the
+  old text size buttons while downloading this update.
 
 ## Changes in 0.10.12
 
@@ -656,7 +666,9 @@ Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
 - Pin any carried inventory or equipment item, including nested bag contents,
   through Pin to HUD in its normal context menu. One left click activates the
   exact item as a tool; a double click opens a container. Right click keeps its
-  native actions and adds Unpin from HUD and the 70/44 px size choice.
+  native actions and adds Unpin from HUD, Small (44 px) and Medium (70 px).
+  Large (102 px) uses the matching 64 px catalogue icon at 96 px inside
+  the frame. Items with only a stock or older 32 px icon omit Large.
 - Pins can be dragged and retain item IDs, sizes and positions per server and
   character. Unavailable items keep their saved shortcut. A selected pin has
   a green inner outline, a clockwise travelling bright segment, a lower marker
