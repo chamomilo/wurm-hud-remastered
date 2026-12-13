@@ -1,5 +1,21 @@
 # Waypointer in Wurm HUD Remastered
 
+## Managing vehicles and animals
+
+From 0.10.12, right-click **Body** and open **Manage**. Choose **Carts and
+Wagons** to go to **Vehicles** or **Animals** to go to **My Animals**.
+Both commands refresh the list and bring Waypointer to the front. Click
+**Manage** next to **Track** to open permissions for that row. You can
+manage an entry without tracking it.
+
+**My Animals** shows whether an animal is hitched, branded or cared for.
+Click the cross beside **Branded** to remove a brand or beside **Cared**
+to stop caring for the animal. Check the name in the confirmation window
+before accepting. The server determines which actions are available.
+If the animal leaves the list, its saved waypoint stays in **Waypoints**.
+
+## Marker and terrain updates
+
 In 0.10.4, Waypointer reuses unchanged marker lists and updates terrain chunks
 affected by incoming tile data. Every second it also checks a 7 × 7 area
 around each loaded player and the tile under each loaded creature, including

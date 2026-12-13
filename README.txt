@@ -1,9 +1,23 @@
-Wurm HUD Remastered 0.10.11
+Wurm HUD Remastered 0.10.12
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.10.12
+
+With Waypointer enabled, right-click Body and choose Manage. Carts and
+Wagons opens Vehicles. Animals opens My Animals. Use Manage beside Track
+to open the selected vehicle's or animal's permissions when available.
+
+My Animals shows Hitched, Branded and Cared. Click the cross next to
+Branded or Cared and confirm to remove the brand or stop caring for that
+animal. Only actions available on the server are enabled.
+
+Waypointer loads each tab on first use. A vehicle you are driving keeps
+its position when turning. The Build menu uses the selected bridge part's
+ID to distinguish construction targets with identical names.
 
 CHANGED IN 0.10.11
 

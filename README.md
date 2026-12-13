@@ -1,7 +1,21 @@
-# Wurm HUD Remastered 0.10.11
+# Wurm HUD Remastered 0.10.12
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.10.12
+
+- With Waypointer enabled, right-click **Body** and choose **Manage → Carts and Wagons**
+  to open **Vehicles**. Click **Manage** beside **Track** to open the game's
+  permissions for that vehicle or ship. Tracking is optional.
+- **Body → Manage → Animals** opens **My Animals**. Check **Hitched**,
+  **Branded** and **Cared** there. Click the cross beside a brand or care
+  status and confirm to remove it when the server allows the action.
+  **Manage** opens permissions for animals you can manage.
+- Waypointer now loads tabs when you first open them. Turning a vehicle
+  you are driving no longer makes its position jump to the map origin.
+- The Build menu uses the selected bridge part's ID to distinguish
+  construction targets with identical names.
 
 ## Changes in 0.10.11
 
