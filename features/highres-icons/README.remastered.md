@@ -22,7 +22,7 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 2,759 reviewed artwork families (882 item and
+The runtime catalogue includes 3,152 reviewed artwork families (1,275 item and
 1,877 world-object families), each at 64/32/16 px with the applicable material masks.
 Exact native metadata selects the artwork; ambiguous or unavailable matches
 retain the existing icon. New artwork continues in the separate development

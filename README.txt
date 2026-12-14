@@ -1,9 +1,28 @@
-Wurm HUD Remastered 0.10.15
+Wurm HUD Remastered 0.11.0
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.11.0
+
+Right-click Body and choose Manage > Friends. Pin or sort friends, check
+their server and last known status, save notes of up to 40 characters and
+manage requests. Choose PM, type a message and press Enter to send it and
+continue in the private tab. Unknown activity stays unknown.
+
+Use Permissions to review individual access to vehicles, houses, animals,
+containers and gates. For a locked container, first open Manage Item on it
+in the same session. Search shows personal entries returned by the server.
+Group access may be missing. Removing a friend leaves object rights intact.
+
+Apply to all adds selected rights to compatible objects in the current
+list. Check the preview before confirming. Bulk changes skip explicit
+denials. Each object is saved separately. Stopping leaves completed changes
+in effect. Check unconfirmed changes in the original object editor.
+
+The icon catalog now includes 3,152 ready families in three sizes.
 
 CHANGED IN 0.10.15
 

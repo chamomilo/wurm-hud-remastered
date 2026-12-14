@@ -1,5 +1,21 @@
 # High-res HUD in Wurm HUD Remastered
 
+## Manage Friends in 0.11.0
+
+Right-click Body and choose Manage → Friends. Sort by name, last seen,
+server or category. The star pins a row locally. Press Enter in the note
+field to save the note and category together. In PM, Enter sends the first
+message and moves the cursor to the private chat tab.
+
+Open Permissions to choose an object or Apply to all. The preview shows
+the changes for each object. Bulk changes preserve other grants and skip
+personal denials. Management includes all ordinary use rights. The server
+processes each object separately. Stopping leaves completed changes in effect.
+
+Search lists personal entries reported by the server. It can omit inherited
+rights. To include a locked container, open Manage Item on it during the
+current session. Removing a friend leaves their object permissions in place.
+
 Double-click a recognized world container to run the native Open action. World
 and Select tooltips no longer ask for weight. Inventory and container-window
 rows still show the weight supplied by the server.

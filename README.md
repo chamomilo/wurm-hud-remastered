@@ -1,7 +1,22 @@
-# Wurm HUD Remastered 0.10.15
+# Wurm HUD Remastered 0.11.0
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.11.0
+
+- Right-click Body and choose Manage → Friends. Pin or sort friends, check
+  their server and last known status, write a 40-character note and manage
+  friend requests. Select PM and press Enter to send the first line and
+  continue in the private chat tab.
+- Use Permissions to review one object or add selected rights across the
+  current list. Check the preview and confirm before applying. Each object
+  is checked separately. Previously completed changes stay in effect if you
+  stop the operation. Explicit denials are skipped in bulk.
+- The server lists manageable vehicles, houses, animals and gates. For a
+  locked container, first open Manage Item on it in the same session.
+  Search shows the server's personal entries and may omit group access.
+- The icon catalog now includes 3,152 ready families in three sizes.
 
 ## Changes in 0.10.15
 
@@ -801,7 +816,7 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 2,759 reviewed artwork families (882 item and
+The runtime catalogue includes 3,152 reviewed artwork families (1,275 item and
 1,877 world-object families), each at 64/32/16 px with the applicable material masks.
 Exact native metadata selects the artwork; ambiguous or unavailable matches
 retain the existing icon. New artwork continues in the separate development
