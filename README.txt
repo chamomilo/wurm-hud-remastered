@@ -22,7 +22,7 @@ list. Check the preview before confirming. Bulk changes skip explicit
 denials. Each object is saved separately. Stopping leaves completed changes
 in effect. Check unconfirmed changes in the original object editor.
 
-The icon catalog now includes 3,152 ready families in three sizes.
+The icon catalog now includes 3,181 ready families in three sizes.
 
 CHANGED IN 0.10.15
 

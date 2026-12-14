@@ -16,7 +16,7 @@ local settings page and one product version.
 - The server lists manageable vehicles, houses, animals and gates. For a
   locked container, first open Manage Item on it in the same session.
   Search shows the server's personal entries and may omit group access.
-- The icon catalog now includes 3,152 ready families in three sizes.
+- The icon catalog now includes 3,181 ready families in three sizes.
 
 ## Changes in 0.10.15
 
@@ -816,8 +816,8 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 3,152 reviewed artwork families (1,275 item and
-1,877 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,181 reviewed artwork families (1,275 item and
+1,906 world-object families), each at 64/32/16 px with the applicable material masks.
 Exact native metadata selects the artwork; ambiguous or unavailable matches
 retain the existing icon. New artwork continues in the separate development
 library. Masters, source references and unfinished masks are excluded from ZIPs.
