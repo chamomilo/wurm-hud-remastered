@@ -1,7 +1,19 @@
-# Wurm HUD Remastered 0.11.1
+# Wurm HUD Remastered 0.11.2
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.11.2
+
+- The icon catalog includes 3,552 unique artwork families in three sizes.
+  Additional confirmed corpse, unfinished furniture, still, wagon and food
+  variants use new or shared reviewed artwork.
+- Food preparation names, fillets, named piles, egg variants, lamps, trellises,
+  fishing rods and other server-generated names now resolve to their icons.
+  Recipe and Novus crafting-name bindings have also been expanded.
+- Guard corpses use the known kingdom artwork when their exact model is
+  unavailable. Hot stills and damaged food storage bins use available native
+  inventory metadata to select the corresponding state.
 
 ## Changes in 0.11.1
 
@@ -823,8 +835,11 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 3,542 reviewed artwork families (1,275 item and
-2,267 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,552 reviewed artwork families (1,275 item and
+2,277 world-object families), each at 64/32/16 px with the applicable material masks.
+Food preparation names, named piles, fillets and fixed recipe results reuse
+their reviewed artwork. Server-generated names also have additional bindings
+for lamps, trellises, fishing rods and Novus crafting results.
 Exact native metadata selects the artwork; ambiguous or unavailable matches
 retain the existing icon. New artwork continues in the separate development
 library. Masters, source references and unfinished masks are excluded from ZIPs.

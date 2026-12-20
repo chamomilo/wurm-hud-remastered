@@ -1,9 +1,23 @@
-Wurm HUD Remastered 0.11.1
+Wurm HUD Remastered 0.11.2
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.11.2
+
+The icon catalog includes 3,552 unique artwork families in three sizes.
+Additional confirmed corpse, unfinished furniture, still, wagon and food
+variants use new or shared reviewed artwork.
+
+Food preparation names, fillets, named piles, egg variants, lamps, trellises,
+fishing rods and other server-generated names now resolve to their icons.
+Recipe and Novus crafting-name bindings have also been expanded.
+
+Guard corpses use the known kingdom artwork when their exact model is
+unavailable. Hot stills and damaged food storage bins use the available
+native inventory metadata to select the corresponding state.
 
 CHANGED IN 0.11.1
 
