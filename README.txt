@@ -1,9 +1,17 @@
-Wurm HUD Remastered 0.11.0
+Wurm HUD Remastered 0.11.1
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.11.1
+
+The icon catalog now includes 3,542 families in three sizes. New bindings
+cover inventory and crafting items, including server-mod furniture, storage,
+vehicles and tools. Butchered corpses use the same icon as intact corpses
+for the reviewed species. Model-specific variants use matching live client
+model data when it is available.
 
 CHANGED IN 0.11.0
 

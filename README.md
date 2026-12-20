@@ -1,7 +1,14 @@
-# Wurm HUD Remastered 0.11.0
+# Wurm HUD Remastered 0.11.1
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.11.1
+
+- The icon catalog includes 3,542 families in three sizes, with expanded
+  inventory and crafting bindings for furniture, storage, vehicles and tools.
+- Reviewed butchered corpses use the same artwork as their intact counterparts.
+  Other model-specific variants use matching live item model data when available.
 
 ## Changes in 0.11.0
 
@@ -816,8 +823,8 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 3,181 reviewed artwork families (1,275 item and
-1,906 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,542 reviewed artwork families (1,275 item and
+2,267 world-object families), each at 64/32/16 px with the applicable material masks.
 Exact native metadata selects the artwork; ambiguous or unavailable matches
 retain the existing icon. New artwork continues in the separate development
 library. Masters, source references and unfinished masks are excluded from ZIPs.
