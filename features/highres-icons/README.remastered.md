@@ -22,8 +22,10 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 3,552 reviewed artwork families (1,275 item and
-2,277 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,502 reviewed artwork families (1,275 item and
+2,227 world-object families), each at 64/32/16 px with the applicable material masks.
+All 110 catalogued painting models share a framed landscape icon. Cargo states
+use the matching native model when it is available during loading.
 Reviewed butchered corpses share their intact counterparts' icons. Bed, tapestry,
 table and trophy variants use their current model when the client has matching
 data for the same object. The expanded bindings also cover inventory and crafting

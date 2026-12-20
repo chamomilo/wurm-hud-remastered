@@ -1,9 +1,22 @@
-Wurm HUD Remastered 0.11.2
+Wurm HUD Remastered 0.11.3
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.11.3
+
+New model-based artwork and bindings cover cabinets and their unfinished
+forms, plaques, black bear trophies, adamantine and glimmersteel boulders,
+trash heap states, the Freedom wagon and the loaded Wagoner wagon.
+
+All 110 catalogued painting models share one framed landscape icon, including
+the Requiem picture recipes and their unfinished variants. Cargo icons use
+matching model information during loading. If the client first sees a cargo
+item without its model, its standard icon is available.
+
+The icon catalog includes 3,502 unique artwork families at 64, 32 and 16 px.
 
 CHANGED IN 0.11.2
 

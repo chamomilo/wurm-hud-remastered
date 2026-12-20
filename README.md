@@ -1,7 +1,18 @@
-# Wurm HUD Remastered 0.11.2
+# Wurm HUD Remastered 0.11.3
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.11.3
+
+- Added model-based artwork and bindings for upper and lower cabinets, unfinished
+  cabinets, plaques, black bear trophies, adamantine and glimmersteel boulders,
+  trash heap states, the Freedom wagon and the loaded Wagoner wagon.
+- All 110 catalogued painting models now share a single framed landscape icon,
+  including the Requiem picture recipes and their unfinished variants.
+- Cargo icons use matching model information during loading. When the client
+  first sees a cargo item without its model, its standard icon is available.
+- The catalog includes 3,502 unique artwork families at 64, 32 and 16 px.
 
 ## Changes in 0.11.2
 
@@ -835,8 +846,10 @@ highlights and magic shimmer across supported item views.
   in the sole Remastered JAR. The module switch controls resource activation;
   saved icon, material and effect settings remain compatible.
 
-The runtime catalogue includes 3,552 reviewed artwork families (1,275 item and
-2,277 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,502 reviewed artwork families (1,275 item and
+2,227 world-object families), each at 64/32/16 px with the applicable material masks.
+Paintings share a framed landscape icon, and cargo variants use model information
+when the client supplies it.
 Food preparation names, named piles, fillets and fixed recipe results reuse
 their reviewed artwork. Server-generated names also have additional bindings
 for lamps, trellises, fishing rods and Novus crafting results.
