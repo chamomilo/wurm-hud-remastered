@@ -1,7 +1,30 @@
-# Wurm HUD Remastered 0.11.3
+# Wurm HUD Remastered 0.12.0
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.12.0
+
+- In Waypointer, open Teleport on Sklotopolis to see travel options, known
+  costs and repeat limits. Unavailable routes are grey. Click a named Home
+  destination to travel. The mod checks the fresh server list before
+  submitting your choice. Unexpected dialogs remain under your control.
+- The event list checks the Sklotopolis calendar every minute and listens for
+  in-game opening notices. Times are local. An estimated opening is marked
+  with ≈. The event end and teleport closing time are separate. The server
+  selects the active destination when you use /eventteleport.
+- Waypointer checks nearby portals, inventory items and available actions
+  without changing your active tool. Review charges and one-time transfers
+  in the confirmation window.
+- Item pins, character preferences and Keybinder activation follow your
+  character between Liberty, Novus, Caza and Infinity. Waypoints remain
+  specific to each map. A character on Mythmoor keeps separate settings.
+- Back up mods/wurm-hud-remastered/ before updating. Remastered copies
+  existing settings and default module data there on first use. Check your
+  bindings and waypoints before archiving old folders. Custom paths remain
+  in effect.
+- The voting window includes the Sklotopolis emblem. The startup screen
+  collection now includes "Horses looking so..." by Heather, Sklotopolis.
 
 ## Changes in 0.11.3
 
@@ -515,7 +538,7 @@ Start Wurm from Steam and enter the game once.
 This release also includes compact server forms and automatic scrollbar hiding,
 blank skill-card fixes, the Metal altar caption, the compact bulk transfer form,
 SkloGraphics expanded cave-buffer support, and the Timers menu mapping to Alarm
-Clock. Keybinder, crafting, Waypointer, native camera behavior and the nineteen
+Clock. Keybinder, crafting, Waypointer, native camera behavior and the
 startup screens retain the integrated updates described in the sections below.
 
 [Download the latest ZIP](https://github.com/chamomilo/wurm-hud-remastered/releases/latest)
@@ -551,16 +574,16 @@ The ZIP contains exactly three files:
     mods/wurm-hud-remastered/wurm-hud-remastered.jar
 
 One JAR contains all eleven components' code and their bundled resources.
-Resource activation follows each component's switch. Existing user files keep
-their legacy locations. No saved bindings, waypoints, alarms or overrides are
-included. Avatar2 remains a separate mod.
+Resource activation follows each component's switch. Keep the existing
+`mods/wurm-hud-remastered/` directory during upgrades. The installer replaces
+only the loader descriptor and JAR in mods. Avatar2 remains a separate mod.
 
 ## Moving from standalone Keybinder
 
-When installing Remastered in the same WurmLauncher folder, existing Keybinder
-bindings load automatically from their old location. Older saved formats are
-supported; exporting and importing is not needed for this kind of upgrade.
-Keep the mods/keybinder folder: it contains your saved bindings.
+On the first start with Keybinder enabled, Remastered copies the default
+bindings, account states, backups and transfer files from `mods/keybinder/`
+into `mods/wurm-hud-remastered/keybinder/`. Keep the old folder until you
+have verified the migration. Explicit custom paths remain in effect.
 
 1. Close the entire game client and WurmLauncher. Make a backup outside the
    installation folder of mods/keybinder and these settings files, if present:
@@ -590,7 +613,7 @@ Keep the mods/keybinder folder: it contains your saved bindings.
    assigned keys and enabled states before deleting any backup.
 
 If the list is empty, check Keybinder's Keybind file setting in the Remastered
-settings page against the original file path. A path change takes effect after
+settings page against the new default or your custom file. A path change takes effect after
 a complete client restart and does not move or merge files. Close the client
 before copying or restoring data; keep the definitions and .accounts companion
 from the same backup together. Retain the original backup if you need to return
@@ -624,16 +647,17 @@ All modules default to enabled. Module switches apply after a complete client
 restart; a disabled module is not constructed and installs no hooks. Other
 settings identify immediate application or restart requirements.
 
-Settings, language, window state, feature preferences and startup presentation
-history share ~/.chamomilo/remastered.properties. Here ~ is the user's home.
-Legacy per-module files are imported only when that module has no records in
-the common config. Existing common records win; old files remain untouched and
-are not written again. Concurrent feature saves preserve other sections, and
-runtime saves preserve pending values that require a restart.
+The default storage root is `mods/wurm-hud-remastered/` in WurmLauncher.
+It contains `remastered.properties` (language, module switches, UI state,
+camera, alarms and history), `keybinder/`, `waypointer/`, `highres-hud/`,
+`combat-knowledge/` and `diagnostics/`. Back up this folder before reinstalling.
+Each game installation has its own settings.
 
-Waypoint and keybind data retain their existing separate files and custom paths.
-Native client data, binary map caches, diagnostic exports and launcher snapshots
-retain their own data formats; they are not additional settings files.
+On first use the shared file is imported from `~/.chamomilo/remastered.properties`
+if the destination is missing. Modules import missing legacy settings sections
+and copy their saved data once when enabled. New files take precedence. Old
+files stay untouched. Explicit custom data locations, native game files and
+the Sklo Launcher inbox retain their configured paths.
 
 Settings and language are local. With automatic updates enabled, Remastered
 checks GitHub for a new stable release at startup. Features such as Waypointer
@@ -674,10 +698,9 @@ target selection and the existing command catalogues.
   their action, tool and target selections. This metadata survives duplication
   and export/import. Existing Custom steps stay custom until explicitly changed.
 
-Existing bindings, account data and custom file paths are retained. Mutable
-legacy descriptor preferences use mods/keybinder.config, keeping the disabled
-standalone loader descriptor from being recreated. The HUD tag is inside the
-Remastered JAR.
+Keybinder preferences are saved in the shared configuration. The old
+`mods/keybinder.config` is a read-only import source. The HUD tag is inside
+the Remastered JAR.
 
 ### Waypointer
 
@@ -696,7 +719,7 @@ lists retain viewport-based controls, filtering, sorting and bulk actions.
   callbacks continue. This contains the reported shadow-map null-buffer crash;
   it does not identify or repair the producer of missing geometry.
 - Coalesced incidents are written by the existing diagnostics worker to
-  wurm-waypointer-data/waypointer-diagnostics-*.log, without render-thread file IO.
+  mods/wurm-hud-remastered/waypointer/waypointer-diagnostics-*.log, without render-thread file IO.
 - Moving-creature classification reuses fixed parsing data and bounded tracking
   identities to reduce temporary allocations and GC pressure. Existing tracking
   IDs, account/server isolation, modifier rules and saved records are preserved.
@@ -706,9 +729,10 @@ lists retain viewport-based controls, filtering, sorting and bulk actions.
   release does not claim a confirmed repair of their presentation/GPU cause.
 
 Open Waypointer with its compass. General settings are now in Main menu >
-Wurm HUD Remastered. Existing wurm-waypointer-data, configuration, map caches
-and explicitly configured data paths remain in use. Network-backed map and deed
-features retain their existing behaviour.
+Wurm HUD Remastered. The default waypoint files, maps, deeds, archaeology data
+and navigation logs are imported from `wurm-waypointer-data/` and
+`mods/wurm-waypointer/` into `mods/wurm-hud-remastered/waypointer/`.
+Network-backed map and deed features retain their existing behaviour.
 
 ### High-res HUD
 
@@ -778,7 +802,7 @@ Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
 
 The bundled 2702-recipe catalogue remains a manual Sklotopolis Novus snapshot;
 unfinished requirements follow the server. Existing pins, portrait overrides
-and combat knowledge paths are preserved. Required default resources load from
+and combat knowledge are imported into Remastered. Required default resources load from
 the single JAR; no loose portrait profile file is installed.
 
 ### Alarm Clock
@@ -816,11 +840,11 @@ camera and Keybinder modules are enabled.
   view, zoom, orbit direction, existing overrides and saved state are retained.
 - One restart-only module switch controls construction and hook installation.
   Disable it and restart the whole client to omit the camera completely.
-- The separate updater is removed from this embedded component. Camera commands
-  and user data paths keep their original namespaces and compatibility.
+- The embedded component keeps the original camera commands and uses the
+  shared updater and settings file.
 
 No new camera modes or gameplay changes are introduced beyond the published
-camera release. Existing state.properties and custom camera settings stay in use.
+camera release. A legacy state.properties is read only to import missing camera state.
 
 ### High-res Icons
 
@@ -885,7 +909,7 @@ Compared with the standalone baseline: [Startup Screen v0.5.2](https://github.co
 Illustrated 1920 x 1080 JPEG loading screens retain the native loading text,
 progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain supported.
 
-- The nineteen-image collection includes credited Sklotopolis scenes:
+- The twenty-image collection includes credited Sklotopolis scenes:
   A Day of Climbing (FlpSilva), Avallone Docks (Encode), and A Fine Work (Mlemow),
   whose pinto horse looks into the dug pit, plus Need a brew ? (Wolfbane),
   showing a copper-still cellar. Troll King Slayer (Cudlekinz) adds an arena
@@ -894,7 +918,8 @@ progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain 
   congregation after removing the source screenshot's interface. Death
   (Red Leaf | Sklotopolis) uses a deep abyss, layered clouds and falling fragments.
   Cathedral at Draynor Village (Spyrian, Infinity 6 server of Sklotopolis) shows
-  the exterior and interior consecutively.
+  the exterior and interior consecutively. Horses looking so... (Heather)
+  shows two grey horses looking back at a third in a forest paddock.
   Titles and source credits are on the images and preserved with the
   embedded collection.
 - Choose a named screen or Random. Left-click the loading background to
@@ -918,7 +943,7 @@ Compact PNG artwork keeps source alpha and window opacity. The pin is
 256 x 234, the clock and compass layers are 256 x 256, and shared
 material tiles repeat at 128 x 128. Native frames, buttons and icon
 atlas geometry are preserved. Other PNGs use lossless compression.
-The nineteen Full HD loading images use baseline JPEG encoding.
+The Full HD loading images use baseline JPEG encoding.
 
 ### Quick Turn
 

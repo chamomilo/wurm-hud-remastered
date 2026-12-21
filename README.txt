@@ -1,9 +1,32 @@
-Wurm HUD Remastered 0.11.3
+Wurm HUD Remastered 0.12.0
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.12.0
+
+- In Waypointer, open Teleport on Sklotopolis to see travel options, known
+  costs and repeat limits. Unavailable routes are grey. Click a named Home
+  destination to travel. The mod checks the fresh server list before
+  submitting your choice. Unexpected dialogs remain under your control.
+- The event list checks the Sklotopolis calendar every minute and listens for
+  in-game opening notices. Times are local. An estimated opening is marked
+  with ≈. The event end and teleport closing time are separate. The server
+  selects the active destination when you use /eventteleport.
+- Waypointer checks nearby portals, inventory items and available actions
+  without changing your active tool. Review charges and one-time transfers
+  in the confirmation window.
+- Item pins, character preferences and Keybinder activation follow your
+  character between Liberty, Novus, Caza and Infinity. Waypoints remain
+  specific to each map. A character on Mythmoor keeps separate settings.
+- Back up mods/wurm-hud-remastered/ before updating. Remastered copies
+  existing settings and default module data there on first use. Check your
+  bindings and waypoints before archiving old folders. Custom paths remain
+  in effect.
+- The voting window includes the Sklotopolis emblem. The startup screen
+  collection now includes "Horses looking so..." by Heather, Sklotopolis.
 
 CHANGED IN 0.11.3
 
@@ -251,8 +274,8 @@ by world, creature type, age, and condition. The HUD uses the existing model
 until the fight ends. It shows a learned damage range after armour when
 there is enough combat-log evidence.
 
-Compact fight snapshots are saved locally in .chamomilo/combat-knowledge
-under the user's home directory. Only attributable non-lethal hits with
+Compact fight snapshots are saved in mods/wurm-hud-remastered/combat-knowledge.
+Only attributable non-lethal hits with
 usable health readings contribute to measured damage.
 
 Chat remembers closed channel tabs. Open Chat channels in Remastered settings
@@ -412,7 +435,7 @@ IDs are retained; bushes have separate IDs. Legacy received data keeps unknown
 fruit status unknown. New species labels are translated in all four languages.
 
 All mod settings, language, window state and feature preferences now share
-user-home/.chamomilo/remastered.properties. A module imports its old settings
+mods/wurm-hud-remastered/remastered.properties. A module imports its old settings
 only when it has no records in that common file. Existing common records win;
 legacy files remain untouched and are no longer written. Waypoint and keybind
 data retain their separate files and custom paths. Map caches and explicit
@@ -514,7 +537,7 @@ prevent wrapped buffer slots from appearing at unrelated map locations.
 Surface mini-map zoom-out now covers up to 480 tiles per side instead of 160,
 so enlarged mini-map windows can show a wider area.
 Its contour interval, north/heading orientation, size and zoom are saved locally
-in .chamomilo/remastered.properties under your user home.
+in mods/wurm-hud-remastered/remastered.properties.
 They survive window recreation, reconnects and restarts; saved dimensions fit
 the current HUD. Surface and cave zoom ranges remain independent.
 
@@ -704,6 +727,22 @@ One JAR contains all code, enabled modules' resource packs and the pinned
 high-res UI SDK. No research, scripts, logs, screenshots, loose assets,
 experimental packs or saved player profiles are included.
 
+Saved data and upgrades
+
+Keep mods/wurm-hud-remastered when updating. Back up this folder before a
+reinstall. Remastered imports the previous user-home/.chamomilo/remastered.properties
+if the new shared file is missing. Camera state is part of that shared file.
+Each installation now has its own settings.
+
+On their first enabled start, modules copy existing default data into
+mods/wurm-hud-remastered. Keybinder uses keybinder/ for bindings and account
+states. Waypointer uses waypointer/ for marks, maps, deeds and logs imported
+from wurm-waypointer-data and mods/wurm-waypointer. HUD data uses highres-hud/
+and combat-knowledge/. Performance captures go to diagnostics/.
+Current files win. Original files are left untouched. Custom data paths and
+the Sklo Launcher inbox stay in effect. Check your data before archiving old
+folders, especially if a standalone mod still uses them.
+
 Moving from standalone Keybinder
 
 Keep mods/keybinder and its keybinds.properties and
@@ -716,7 +755,9 @@ Here ~ means your Windows user home directory.
 Rename only the standalone loader descriptor; do not delete its data folder.
 Remastered reads the old settings and bindings in the same WurmLauncher folder.
 No export/import is needed for this migration. If bindings appear empty, check
-Keybinder's Keybind file setting against the old path, then restart. A path
+Keybinder's Keybind file setting against the new default
+mods/wurm-hud-remastered/keybinder/keybinds.properties or your custom path.
+Restart the client after editing the path. A path
 change does not move or merge files. Restore matching backup files together
 while the client is closed.
 
@@ -731,12 +772,12 @@ THE INCLUDED COMPONENTS
 - High-res Icons: the reviewed integrated item-icon pack.
 - Material Colors: the supported material palettes and masks; SkloGraphics
   retains unrelated lighting, shaders and world effects.
-- Startup Screen: the nineteen-screen loading collection and credited artwork.
+- Startup Screen: the twenty-screen loading collection and credited artwork.
 - Quick Turn: responsive cart/wagon visual steering, hitch/rider/particle follow.
 - Launcher compatibility: integration with Sklo Launcher.
 - Connection Fix: native disconnect handling when the server closes the connection.
 
-Settings are on the local shared page; user data retains its legacy paths.
+Settings are on the local shared page. Default data stays under mods/wurm-hud-remastered.
 Recent integrated changes also include the startup update progress window,
 per-session recipe Back/Ahead history, the recipe Craft action, and the fix
 that keeps floor-loom damage separate from its crafting weight.
@@ -835,9 +876,10 @@ The embedded high-res UI SDK is pinned to 0.4.15 and included once.
 
 Startup artwork credits remain on the images. The collection includes
 A Day of Climbing (FlpSilva), Avallone Docks (Encode), A Fine Work (Mlemow),
-Need a brew ? (Wolfbane), Troll King Slayer (Cudlekinz | Sklotopolis), and
-Death (Red Leaf | Sklotopolis), and Silverlake sermons at Revival event
-(Opene/Sklotopolis).
+Need a brew ? (Wolfbane), Troll King Slayer (Cudlekinz | Sklotopolis),
+Death (Red Leaf | Sklotopolis), Silverlake sermons at Revival event
+(Opene/Sklotopolis), Cathedral at Draynor Village (Spyrian, Infinity 6 server
+of Sklotopolis) and Horses looking so... (Heather | Sklotopolis).
 Compact terrain artwork comes from the user-supplied Thources Minimap 1.0.0
 reference archive. Its executable mod classes are not included.
 See the published component guides and embedded notices for original projects.
