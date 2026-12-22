@@ -1,9 +1,19 @@
-Wurm HUD Remastered 0.12.0
+Wurm HUD Remastered 0.12.1
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.12.1
+
+- The queue monitor counts the current action toward your character's limit.
+  If all eight slots are occupied, six more clicks leave the count at eight.
+  The extra clicks never appear as slots open up. The monitor clears as soon
+  as the last action finishes.
+- When you select several targets, the monitor records only as many actions
+  as there are free slots. A command that handles all targets together still
+  uses one slot.
 
 CHANGED IN 0.12.0
 

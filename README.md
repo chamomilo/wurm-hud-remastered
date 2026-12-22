@@ -1,7 +1,17 @@
-# Wurm HUD Remastered 0.12.0
+# Wurm HUD Remastered 0.12.1
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+## Changes in 0.12.1
+
+- The queue monitor counts the current action toward your character's limit.
+  If all eight slots are occupied, six more clicks leave the count at eight.
+  The extra clicks never appear as slots open up. The monitor clears as soon
+  as the last action finishes.
+- When you select several targets, the monitor records only as many actions
+  as there are free slots. A command that handles all targets together still
+  uses one slot.
 
 ## Changes in 0.12.0
 
