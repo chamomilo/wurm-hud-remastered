@@ -1,9 +1,18 @@
-Wurm HUD Remastered 0.12.1
+Wurm HUD Remastered 0.13.0
 
 Eleven selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+CHANGED IN 0.13.0
+
+- Open Main menu > Wurm HUD Remastered > SkloGraphics compatibility.
+  Choose Remastered, SkloGraphics or Vanilla separately for third-person view,
+  the map, the minimap and inventory windows. Inventory windows include
+  chests and bags. Restart the client completely after changing these choices.
+- The Build Menu now treats the Christmas tree recipe as requiring a whole
+  tree and selects the required wood automatically.
 
 CHANGED IN 0.12.1
 
@@ -722,6 +731,14 @@ Download: https://github.com/chamomilo/wurm-hud-remastered/releases/latest
 5. Start through Client Mod Launcher. Open Main menu > Wurm HUD Remastered.
    Module switches apply after a COMPLETE client restart. Check your existing
    data before deleting any backup.
+
+In SkloGraphics compatibility, choose Remastered (default), SkloGraphics
+or Vanilla separately for 3rd person view, map, minimap and inventory windows.
+The inventory choice covers the player inventory, chests and bags. Restart
+the client completely. Vanilla uses the standard client and adds no minimap.
+Remastered inventory windows require High-res HUD with inventory enabled.
+Remastered maps require Waypointer. Use the minimap console command to toggle
+the Remastered minimap with any full map.
 
 Connection Fix is enabled by default. When the server closes the TCP
 connection, the client uses its normal disconnect handling. The switch is

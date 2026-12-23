@@ -1,7 +1,1064 @@
-# Wurm HUD Remastered 0.12.1
+# Wurm HUD Remastered 0.13.0
+
+<!-- sklotopolis-guide -->
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/01-wurm-hud-remastered.png" alt="Wurm HUD Remastered">
+</p>
+
+**Hello, Sklotopolis!**
+
+We’ll happily spend weeks digging a tunnel through a mountain. Five minutes digging through menus and we’re asking each other, *“Why the hell is this still so hard?”*
+
+To the people who made Wurm, hats off. You gave us a world we still want to live in after all these years. Some of the windows, though, still look like someone went to lunch halfway through making them.
+
+We’re a few players here on **Sklotopolis**. We started **Wurm HUD Remastered** because we want to spend our evenings enjoying Wurm. Every time we trip over an old limitation or a half-finished feature, we ask what we wish the game would do for us right then.
+
+Left your wagon somewhere in the woods? Click the compass, pick your wagon and follow the line back. Hunting treasure? Read your Loot Map and the route to your next clue lights up on the ground. Wondering what a full Carbs bar actually does for you? Hover over it.
+
+That’s what **Remastered** means to us. We rethink each job, add what’s missing and put it all in one client mod.
+
+**One install. One settings window. Switch on just the modules you want.**  
+[Download Wurm HUD Remastered on GitHub](https://github.com/chamomilo/wurm-hud-remastered/releases/latest)
+
+## Map and minimap
+
+**Map.** “Meet me at the east docks.” Which turn was it again? Drop a waypoint, start the navigator and follow the coloured line all the way there. Switch settlements, their boundaries and roads on or off to see just what you need.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/waypoint.png" alt="Full map of Novus with deed boundaries and a cyan navigation line from the white player arrow to East docks">
+  <br><em>On Novus, follow the cyan line from the white arrow. Turn left at the crossroads, then right for the docks.</em>
+</p>
+
+<details>
+<summary><strong>Find a deed, set a waypoint and share a destination</strong></summary>
+
+Press **M**. Use **Deeds** to show settlements and their boundaries, **Roads** to see the highway network and **Marks** to show your own markers. Search for a deed by name or browse the other Sklotopolis maps.
+
+Left-click an empty spot to create a waypoint. Click the compass, find your destination and choose **Nav**. Use **Share** and **Paste Shared** to help a friend find the same spot.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/waypoint-beam.png" alt="A bright cyan waypoint beam rises above a field in front of a covered wagon on Novus">
+  <br><em>Close the map and you can still see where you’re headed. The cyan beam marks the exact spot in the field.</em>
+</p>
+
+Just want a note on the map? Right-click a spot and give it a name.
+
+</details>
+
+**Minimap.** Keep the next turn in sight while you ride. Make the minimap bigger or smaller, zoom in on a junction or let the map turn with you. Hover for details and choose whether to see nearby creatures, containers or both.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/mini-map.png" alt="Rotated in-game minimap of Sklotopolis Novus with diagonal roads and deed boundaries, red and green creature markers and blue container stars">
+  <br><em>Riding through Novus with the minimap turned to face the way you’re looking. The roads rotate, the labels stay level.</em>
+</p>
+
+<details>
+<summary><strong>Resize, rotate and see what’s under your cursor</strong></summary>
+
+Press **M** and choose **Mini Map**. Drag the lower left corner to resize the window. Scroll to zoom. Click the compass arrow in the lower right to switch between north up and heading up. Labels stay horizontal as you turn.
+
+Hover over a tile for its coordinates and terrain, or over a marker to see the name of a creature, container, deed or waypoint. In **Mobs** and **Containers**, switch **Show on map** on or off independently.
+
+Switch between **Ground** and **Cave** at the bottom. Set a contour interval to see the slopes around you, or set it to zero to hide the lines.
+
+</details>
+
+## Waypointer
+
+**Waypoints.** Found a good clay pit? Mark the spot where you’re standing or drop a waypoint anywhere on the map. Give the pit a shovel icon and your deed a little house. When it’s time to head home, pick the house and follow the moving line through the trees.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/waypoints.gif" alt="Moving yellow dashes lead from a horse-drawn wagon across a field and into the woods">
+  <br><em>Follow the yellow dashes across the field and into the woods.</em>
+</p>
+
+<details>
+<summary><strong>Choose a marker, start navigation and set a welcome chime</strong></summary>
+
+Click the compass, open **Waypoints** and choose **Add… → Here** to save your current spot. To mark a place you haven’t reached yet, press **M** and left-click an empty spot on the map.
+
+Pick a house, a shovel or a tall beam under **World style**. Make the beam bright red or choose your own colour. Use **On/Off** to show or hide each marker without losing it. Click **Nav** to follow the route and **Stop** to end navigation.
+
+Set **Arrival radius** to 20 metres on your home waypoint and you’ll hear a welcome chime as you ride up to the gate. Set it to zero for a quiet arrival.
+
+</details>
+
+**Loot Maps.** Treasure hunting gets a lot quicker. Read your map, follow the navigation line and read again where it ends. The navigator looks for a quick route between readings, following trails through the hills and skirting the water. When you reach the final spot, a shovel shows you where to dig.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/loot-map.png" alt="Orange navigation line from a forest road to the next Loot Map reading in the hills">
+  <br><em>Follow the orange line to your next reading. Each clue brings you closer to the dig.</em>
+</p>
+
+<details>
+<summary><strong>From the first reading to the final dig</strong></summary>
+
+Waypointer reads the direction and distance clues in Events and updates the next target for you. It uses known roads, slopes and water to find the fastest route it can. Routes can change as new terrain comes into view.
+
+Once the game confirms the spot, the marker changes to a shovel. Use your shovel on the Loot Map, deal with the ambush and open the chest.
+
+</details>
+
+**All your teleports in one place.** Heading home, travelling through a portal or joining a hunt? Open the **Teleport** tab, choose your destination and go. No console commands to remember.
+
+<details>
+<summary><strong>Choose a destination and check event times</strong></summary>
+
+Click the compass and open **Teleport**. Check **All Routes** for available trips, prices and cooldowns. Unavailable options are grey. Choose **Home Locations** to pick where you land.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/teleport-home.png" alt="Home destinations including Haven and Outside Haven">
+</p>
+
+In **Events**, check when a teleport opens and closes in your own time zone. The hunt can keep going long after the teleport closes. An **≈** marks an estimate.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/04-sklotopolis-events.png" alt="The Events list showing local start, opening and closing times">
+  <br><em>In this example, the hunt continues for half an hour after the teleport closes.</em>
+</p>
+
+</details>
+
+**Animals and vehicles.** Can’t find your horse or remember where you left the cart? Set a waypoint and follow the navigation line back to it. You can also see which horses are hitched, branded or cared for.
+
+<details>
+<summary><strong>Track a cart or a horse</strong></summary>
+
+Right-click **Body** and choose **Manage → Carts and Wagons** or **Manage → Animals**. Or just click the **compass** and open the **Vehicles** or **My Animals** tab.
+
+Refresh the list and click **Track** to mark your horse or cart. Click **Nav** to draw a line to it. If it goes out of sight, the line leads to its last known position. The game’s permissions apply when looking for an animal.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/my-animals.png" alt="Two example horses in My Animals with status, tracking and management controls">
+</p>
+
+</details>
+
+**Nearby creatures, containers and items.** Show **only diseased animals** when you’re tending the herd, or **only trolls** when you’re out hunting. Turn on **Show on map** to see them on both the full map and the minimap. You can add containers too. Pick everything in the same window, with no console commands to remember.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/show-on-map.png" alt="The same stretch of road on the full map and minimap, with green horse dots, red wolf dots and blue stars for crates">
+  <br><em>Full map on the left, minimap on the right. Here the green dots are horses, the red dots are wolves and the blue stars are crates.</em>
+</p>
+
+<details>
+<summary><strong>Choose what appears on your maps</strong></summary>
+
+Open **Mobs** or **Containers**, enter names separated by commas and exclude anything you don’t want. Switch on **Show on map** for either list or both. Change a filter and the markers update automatically.
+
+Green means a peaceful species, red means an aggressive one and a blue star marks a container. Hover over a marker to see its exact name. The markers follow movement as long as your client can see the target.
+
+For loose items, search the **Objects / Items** tab. Choose **Add to monitor** to keep a filtered list handy while you play.
+
+Want a heads-up while you travel? In **Creatures Highlight**, choose outline colours and switch on **Auto-mark** for diseased animals, Champions or Uniques. Each match gets its own waypoint.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/monitor.png" alt="Nearby horses and wolves listed by distance, with the closest horse marked">
+  <br><em>The first horse is already marked. Choose Clear to stop tracking it.</em>
+</p>
+
+</details>
+
+**Tree Hunter and tile highlights.** Looking for a sprouting oak? Pick the species and growth stage, then see the matching trees around you. You can also spot ripe crops and ground your horse can’t cross.
+
+<details>
+<summary><strong>Pick trees, bushes, harvests and meteorites</strong></summary>
+
+In **Tiles Highlight**, switch on **Tree Hunter** and choose a colour. You can combine species, age, pruning, harvest and sprout filters.
+
+**Got a tree farm?** Set **Age** to **Overaged**. The trees ready for the axe light up, so you can leave the younger ones growing. Grab your hatchet and chop, chop, chop!
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/tree-hunter.png" alt="Tree Hunter switched on with Age set to Overaged and all other filters set to Any">
+</p>
+
+**Don’t ride past another meteorite.** With **Chime** and **Auto-mark** on, you’ll hear a chime and get a waypoint as soon as a fallen meteorite comes into view. You can ride on and come back for it later.
+
+</details>
+
+**Archaeology.** Read your completed report with **Get direction** and the navigator starts automatically. Follow the line straight to your next clue and zero in on the cache faster.
+
+<details>
+<summary><strong>Follow the trail from the report to the cache</strong></summary>
+
+Each time you get a new direction, the same waypoint moves and the route updates. Already found a cache for that deed? Waypointer remembers the exact tile on that server and can guide you back to it. You can also turn on a chime to hear when a report is complete.
+
+</details>
+
+## High-res HUD
+
+**New interface.** All the Remastered windows share the same colours, fonts and controls. Make chat easier to read or turn your inventory almost transparent so you can see what’s happening behind it. Adjust the font size and opacity in each window and see the change instantly.
+
+<details>
+<summary><strong>Adjust a window without leaving the game</strong></summary>
+
+Click **−** or **+** to change the reading size one step at a time. Drag the green slider next to them to adjust opacity. In Chat and Events, look beside the channel tabs. Each window has its own controls, so you can enlarge chat and keep your inventory compact.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/character.png" alt="In-game Character window with minus, plus and the green opacity slider in the title bar">
+  <br><em>Look in the top right, just before the minimise button. The same controls work across Remastered windows.</em>
+</p>
+
+</details>
+
+**Multi-language interface.** Enjoy the HUD in your own language. You’ve asked for **English, Brazilian Portuguese, German and Russian** so far. Missing yours? Just ask. We’d be happy to add it.
+
+<details>
+<summary><strong>Switch languages while you play</strong></summary>
+
+Open **Main menu → Wurm HUD Remastered** and choose your language in the first row. The menus, buttons and tooltips update while you play. Player names and messages from the server stay exactly as you received them.
+
+</details>
+
+**Inventory, equipment and pins.** Pin your bag of vessels to the HUD. Whenever you need a jug or a bowl, double-click the pin to open the bag. Drag the vessel back onto the pin to put it away. One click on a tool pin activates that exact tool, even if it’s tucked inside a bag.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/pins.png" alt="In-game HUD with pins for a bag, rope, barrel, axe, shovel and pickaxe">
+  <br><em>Small pins for the bag and rope, bigger ones for the barrel and axe. You choose the size and position of each pin.</em>
+</p>
+
+<details>
+<summary><strong>Set up your own tool row</strong></summary>
+
+Right-click a carried or equipped item and choose **Pin to HUD**. Drag the pin into place. Choose Small, Medium or, for supported high-resolution icons, Large. A green outline shows which tool you’ve selected.
+
+Right-clicking still opens the item’s usual actions. Pins remember their size and position, and they follow your character between Liberty, Novus, Caza and Infinity. Map waypoints stay with their own map.
+
+</details>
+
+**Build Menu.** One clay bowl for yourself or a whole batch for the village? Pick what you want to make once. The new Build Menu finds the clay in your bags. Click **Build** for one bowl or choose a number to queue a batch.
+
+<details>
+<summary><strong>Queue a batch or choose the next part of a big build</strong></summary>
+
+Check how much material you have and your chance of success before you start. The numbered buttons use your free action slots and reserve materials for each attempt, so the same lump of clay can’t be counted twice.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/build-menu.png" alt="Clay bowl in the Build Menu with inventory auto-pick, clay stock, success chance and queue buttons from 1 to 10">
+  <br><em>One click on Build for a single attempt. The buttons just below it let you queue up to ten.</em>
+</p>
+
+Working on something unfinished? Pick a part in **Remaining to finish**. Continue adding that part until you run out or choose a different one.
+
+For a bigger project, search recipes by name or material. Expand the knarr, find its stern and click **Craft** to open that part in the Build Menu. Go back and the recipe is still open where you left it.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/03-knarr.png" alt="The knarr recipe expanded down to the stern, with its Craft button">
+</p>
+
+</details>
+
+**Skills.** What do you actually gain from another ten points of Foraging? Open a skill card and compare what you can do now with what comes next.
+
+<details>
+<summary><strong>Explore 138 illustrated skill, group and characteristic cards</strong></summary>
+
+Press **K** and double-click a skill, or open its card from Build. Check action times, estimated chances and factors affecting skill gain. Follow related skills, look up titles and read the Wiki tab without leaving Wurm.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/02-foraging.png" alt="Foraging card with an illustration, current skill and quality limits for finds">
+</p>
+
+</details>
+
+**Chat and Events.** Read your favourite chats right on the game screen. Keep working at the forge and catch the reply about that spare cart, even with the chat window tucked away.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/chat.png" alt="Example Village and Local messages in green and gold over a Wurm workshop">
+  <br><em>Two channels, two colours. You can follow both conversations without switching tabs.</em>
+</p>
+
+<details>
+<summary><strong>Put only the channels you want on screen</strong></summary>
+
+Right-click a chat tab and choose **Show on HUD**. Pick a colour for that channel. Scroll back through the feed with the wheel. You can also adjust the reading size and opacity of Chat and Events separately.
+
+</details>
+
+**Health bar.** Your character comes to life in an **animated 3D portrait** beside your health and stamina. Ever wondered why you should keep **Carbs** full? Hover over any gauge to see what it does, your current level and how it’s affecting you right now.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/health.png" alt="Chamomilo’s in-game portrait beside the health, stamina, water, food, nutrition, sleep bonus and Favor bars">
+  <br><em>Chamomilo on the road. While you’re riding, the Disembark button appears just below your gauges.</em>
+</p>
+
+<details>
+<summary><strong>What does a full Carbs bar actually do?</strong></summary>
+
+At full **Carbs** you use about **33% less water**. That’s fewer stops for a drink on a long ride. Hover over Carbs to see how much water you’re saving at your current level.
+
+**Calories** slow stamina drain. **Proteins** slow food consumption. **Fats** help Favor regenerate faster and make your sleep bonus last longer. Each tooltip shows the effect at your current level.
+
+Click your portrait to change pose, use the wheel to zoom or right-click for display options. You can also toggle your sleep bonus directly from the bar.
+
+</details>
+
+**Select bar.** See what you’ve selected and what you can do with it. Pick a creature and its **animated 3D portrait** appears alongside its health and quick actions. Want the view back? Switch off the **Pin** next to × and the bar hides five seconds after you move the pointer away.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/select.png" alt="In-game Select bar with a mount at full health two metres away, five quick actions and a pin just left of the close button">
+  <br><em>Two metres away and at full health. The little brass pin in the top right controls auto-hide.</em>
+</p>
+
+<details>
+<summary><strong>Inspect a target, use quick actions and control auto-hide</strong></summary>
+
+Drag the portrait to turn the model, scroll to zoom and right-click for the selected target’s usual actions. Scroll over the shortcut row to see more actions. The thin bar below shows progress.
+
+Move the pointer back over the bar to keep it open. The five seconds start again when you leave. Turn **Pin** back on to keep the bar on screen.
+
+</details>
+
+**Fighting HUD.** Are your blows landing, or is that troll parrying them? The HUD tracks the blows you trade and recommends a stance. Hover over **Footing**, **Distance** or **Combat Focus** to see what fighting uphill costs you, how far is too far and exactly what you gain by focusing.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/fighting.png" alt="In-game fight against an aged raging troll with 72% health, an estimated 71% hit chance and a recommendation to attack from the left">
+  <br><em>Against this troll, switching from right to left gives an estimated 7% better chance to hit. Green marks your stance and gold marks the recommendation.</em>
+</p>
+
+<details>
+<summary><strong>Read the fight, find better ground and see what Focus adds</strong></summary>
+
+**Should you move?** Hover over **Footing** to see how standing below your opponent affects your combat rating. Hover over **Distance** to check your range in metres and the penalty for being too far away or too close. Move into optimal range and that penalty disappears.
+
+**Is another level of Focus worth it?** In automatic combat, hover over your Focus level to see your current bonuses. Hover over the **Combat Focus** button to compare all five levels and see which one comes next. At level 4 you deal 10% more melee damage. At level 5 you take half the incoming melee damage. Getting hit can lower your Focus.
+
+**Every exchange counts.** With combat learning enabled, the HUD records the incoming and outgoing blows it can identify in your combat log. It distinguishes hits, misses, parries, glancing blows, shield blocks and dodges. You can see the number of observations and kills behind the figures.
+
+**Where should you aim?** Compare hit, parry and glance chances. As you fight similar opponents, the HUD uses those encounters to estimate damage after armour. Hover over a stance arrow for the chance of switching to it. Locked stances are left out of the recommendation.
+
+Hover over a special move to see what it does, how long it takes to wind up and how much stamina it costs. For weapon moves you’ll also see an estimated chance of success.
+
+</details>
+
+**Postbox.** Before you pay for a parcel, look inside the backpack, open the little box inside it and check the enchants on the needle.
+
+<details>
+<summary><strong>Inspect a delivery before paying</strong></summary>
+
+Right-click a working mailbox and choose **Postbox**. In Incoming, expand the parcel and select an item to see its quality, damage, expiry and enchantments supplied by the server. Looking is free. Accepting or returning applies to the whole package.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/postbox.png" alt="An enchanted needle inside a small box inside a mailed backpack, with the charge shown before acceptance">
+</p>
+
+</details>
+
+**Friends and permissions.** Keep your closest friends at the top of the list, see who’s around and on which server, answer friend requests and start a private chat, all in one window.
+
+<details>
+<summary><strong>Organise your friends list, send a PM and manage access</strong></summary>
+
+Right-click **Body** and choose **Manage → Friends**. Pin or sort friends, check their last known status and add a short note such as “Lent me the cart at the east gate”. Choose **PM**, type your first line and press Enter to continue in a private tab.
+
+Need to let a friend through the gates? Open **Permissions**, review their individual rights and preview changes to several objects at once. Group access may be missing from the list. Removing a friend leaves existing permissions in place.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/friends.png" alt="Friends window with Mira online on Novus, a note about the cart and her permissions for the wagon Pioneer1">
+  <br><em>Mira can ride along without needing permission to drive the wagon or open its hold.</em>
+</p>
+
+</details>
+
+## Keybinder
+
+**One key, many actions.** Point at a field and press **F**. Your rake comes out and you start farming. Want to harvest and replant too? Put the whole sequence on that key.
+
+Every sequence starts with your keypress. No scripts, no automated movement, no unattended play. **Just a simpler, smarter keybinder.**
+
+<details>
+<summary><strong>Capture actions, build a sequence or fit a whole menu on one key</strong></summary>
+
+**Teach it by doing.** Click **Capture Action** and perform the action once, even from a server mod’s menu. Choose the tool and target and save. No action IDs to look up or files to edit.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/05-capture-action.png" alt="Keybinder waiting for you to perform an action through its menu">
+</p>
+
+**Chain actions.** Use the tool on your belt, find one in a bag or work empty-handed. Target the object under your pointer, your selection, a nearby tile or a 3×3 area. Each press queues only what fits in the free slots.
+
+**Quick Button.** Press the key, click an action and it runs straight away. Use the same key to pray, drink water, open your inventory or your wagon’s cargo hold, or turn on climbing. You can pick something different every time.
+
+**Multi Button.** Hold the key to choose an action, then tap it to run it. Each tap repeats your choice until you switch. Use the same key to chop down trees, dig or farm a 7×7 area. Heading to the orchard? Hold the key, choose **Pick sprout** and you’re ready to go without opening the settings.
+
+**Use the mouse wheel.** Try scrolling to push and pull a piece of furniture, then hold Ctrl and scroll to turn it.
+
+**Smart Improve** picks the right tool or material for the next step each time you press the key. **Archaeology Identify** switches between brush and chisel for you.
+
+**Keep your shortcuts.** Import your Wurm binds, sort and edit them in game, and choose which ones to use for each character and server.
+
+</details>
+
+**Queue monitor.** Did that last Mine click count? See the running action and what’s waiting behind it, including the tool and target when known.
+
+<details>
+<summary><strong>See how many actions actually fit</strong></summary>
+
+The current action takes a slot. If you have room for eight actions, clicking fourteen times still gives you eight. The monitor clears when the last action finishes.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/farming-queue.png" alt="Farming in progress, with harvest and replant, repair and pray waiting in the queue">
+  <br><em>Still working the field? You can see at a glance that the repair is already queued.</em>
+</p>
+
+</details>
+
+## Alarm Clock
+
+**Reminders while you play.** Get a nudge to eat, drink, pray or spend your Favor when it fills up. Need to check the forge in ten minutes? Add a reminder of your own.
+
+<details>
+<summary><strong>Set your own alarms and choose how they get your attention</strong></summary>
+
+Choose when food or water is low enough to warn you. Turn on reminders for prayer and meditation, or use **New alarm** for a one-off or repeating timer.
+
+Pick a chime, a message in Events, an on-screen reminder or an animated clock. Alarms keep working when you close the list.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/06-favor.png" alt="A full Favor reminder with a custom message, colour and chime">
+</p>
+
+</details>
+
+**Time lock.** Want to finish the roof in daylight? Keep the sky at noon on your screen while your clock and alarms keep real Wurm time.
+
+<details>
+<summary><strong>Set the light for your own client</strong></summary>
+
+Open Alarm Clock, set an hour and minute and enable **Lock time**. Hover over the clock to compare the two times. Turn it off to see the current sky again. The server calendar keeps running.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/time-lock.png" alt="Alarm Clock showing Game time 22:15 and Lock time enabled at 12:00">
+  <br><em>It’s 22:15 in Wurm, but you still have the midday sun to work by.</em>
+</p>
+
+</details>
+
+## How Wurm looks and feels
+
+**High-res Icons.** We’ve made new high-resolution icons for **over 3,000 objects in Wurm**. Even in a packed backpack you can spot your mallet, pickaxe or sickle at a glance.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/remastered-vs-original.png" alt="Original and Remastered icons for a backpack, mallet, pickaxe, sickle, great helm and compass">
+  <br><em>Same six items at the same display size. Original Wurm icons above, Remastered icons below.</em>
+</p>
+
+<details>
+<summary><strong>Recognise parts, materials and rare items</strong></summary>
+
+Tools and their loose parts have matching artwork. The catalogue covers items and world objects in three sizes. Supported icons show material colours, rarity and enchantment effects. If the client can’t tell two variants apart, the original icon stays available.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/high-res-icons.png" alt="Backpack, hatchet, pickaxe, mallet, sickle, helmet and other high-resolution icons">
+</p>
+
+</details>
+
+**Material Colors.** Ever made a whole suit of gold plate only to see grey armour? Now it finally gleams gold. An iron pickaxe looks darker than a steel one, and a copper shield has that warm copper colour. You can tell the materials apart on the items themselves and on their inventory icons.
+
+It works for wood too. Build a wagon from lingonberry and the frame is deep red. Build the same wagon from birch and it’s pale.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/wood-lingonberrywood.png" alt="Covered wagon with a deep red lingonberry frame and wheels">
+  <br><em>Lingonberry</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/wood-birchwood.png" alt="The same covered wagon with a light birch frame and wheels">
+  <br><em>Birch</em>
+</p>
+
+<details>
+<summary><strong>Compare the materials in your inventory</strong></summary>
+
+There are colours for 14 metals and 26 kinds of wood. On supported equipment, furniture and vehicles, only the relevant parts change. The wagon keeps its canvas cover and fittings. A blade can change colour while its leather grip stays the same.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/four-metals.png" alt="Pickaxe, shield, breast plate and great helm icons in iron, steel, copper and gold">
+  <br><em>Which pickaxe is steel? Look at the head. The wooden handle stays the same.</em>
+</p>
+
+</details>
+
+**Third Person View.** With **Orbit**, Wurm renders the world around the camera, wherever you fly it. Glide through a mine entrance, look around underground, swoop back into daylight and dive straight back in.
+
+<details>
+<summary><strong>Take the camera from the surface into a mine and back</strong></summary>
+
+Hold Orbit to swing around your character and zoom out for a better view of your build. In flying freelook, the view switches between the surface and the cave as the camera passes through the entrance. Your character can stay right where you left them.
+
+The camera adjusts around obstacles and remembers your view and zoom. With Keybinder enabled, you can put the camera controls on your favourite keys.
+
+</details>
+
+**Quick Turn.** A wagon used to sit level even halfway up a steep hill. Now it tips back on the climb, noses down on the descent and leans left or right across a slope. Turn the horses and the wagon swings round with them straight away.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/quick-turn.png" alt="Four horses pulling Chamomilo’s covered wagon across a steep grassy slope on Novus">
+  <br><em>Look at the driver’s bench. The whole wagon leans with the hillside.</em>
+</p>
+
+<details>
+<summary><strong>What changes when you drive</strong></summary>
+
+Covered wagons, large carts, creature transporters and ship transporters follow the slope of the ground or bridge deck. The drawbar follows the team, and the driver’s view follows the wagon through the turn.
+
+The small cart keeps its usual stance. Underground, vehicles use their usual positions. Speed, steering and collisions still work as they do in Wurm.
+
+</details>
+
+**Startup Screen.** You share your best screenshots on the Sklotopolis Discord. **We put them on your Wurm startup screen!**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/07-a-day-of-climbing.jpg" alt="An armoured climber overlooking a mountain valley at sunset">
+  <br><em>A Day of Climbing · Original screenshot by FlpSilva, Sklotopolis</em>
+</p>
+
+<details>
+<summary><strong>Choose a favourite or let all 20 scenes rotate</strong></summary>
+
+Pick a scene by name or choose **Random** to see a different view as Wurm loads. Left-click the picture to skip ahead. The original contributors are credited on the community scenes.
+
+</details>
+
+## Connection Fix
+
+When the server closes the connection, Wurm shows its usual disconnect screen so you know it’s time to reconnect.
+
+<details>
+<summary><strong>When the fix applies</strong></summary>
+
+This module is on by default. It passes a closed server connection to Wurm’s own disconnect handling. You still choose when to reconnect.
+
+</details>
+
+## How to get started
+
+For Wurm Unlimited with Java 8 and Ago’s Client Mod Launcher. Everything runs on your client. Choose English, Brazilian Portuguese, German or Russian in the shared settings.
+
+**1.** Close Wurm and WurmLauncher. Back up your settings, bindings and saved mod data. Check the included **README.txt** for existing mods to disable before launch.  
+**2.** Download [**wurm-hud-remastered.zip**](https://github.com/chamomilo/wurm-hud-remastered/releases/latest/download/wurm-hud-remastered.zip). Extract that one archive into **WurmLauncher**, merging the mods folder.  
+**3.** Start the game and open **Main menu → Wurm HUD Remastered**. Pick the modules you want. Fully restart the client after changing module switches.
+
+We’d love to hear from you. **Which job in Wurm still takes far too many clicks?** Tell us what you’re doing and which bit gets in the way.
+
+## Which mods can I retire?
+
+If you use these mods for the jobs below, you can cross them off your download list. Turn on the corresponding features in Remastered and you’re ready to go.
+
+- **WurmESP / WurmEspRevisited** — Give creatures coloured outlines and automatically mark Uniques, Champions or diseased animals.
+- **Scanner** — Get an alert when a matching animal, Unique or treasure comes into range.
+- **Waypoints** — Save a spot, share it with a friend and follow a line back to it.
+- **Thource’s Minimap Mod** — Keep a rotating map beside you as you ride, with creature and container markers you can switch on and off.
+- **Custom Actions** — Bind a favourite action, a sequence or a quick menu to one key.
+- **i2improve (I2I) and Improved Improve** — Let Smart Improve pick the right tool or material for each improvement step.
+- **TimeLock** — Keep daylight on your screen while the server clock keeps ticking.
+- **Connection Fix** — See Wurm’s disconnect screen when the server closes the connection.
+
+**SkloGraphics compatibility.** Wurm HUD Remastered is fully compatible with SkloGraphics. Like the SkloGraphics camera and the Remastered minimap? Keep both. You can choose which mod handles each feature they share.
+
+<details>
+<summary><strong>Choose your camera, map, minimap and inventory windows</strong></summary>
+
+Open **Main menu → Wurm HUD Remastered → SkloGraphics compatibility**. Pick **Remastered**, **SkloGraphics** or **Vanilla** separately for each of the four settings. Remastered is the default.
+
+The inventory setting also covers chests and bags. Choosing Vanilla for the minimap hides it. Restart the client completely to apply your choices.
+
+</details>
+
+<!-- /sklotopolis-guide -->
+
+## Documentation and release history
 
 Eleven selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+<details>
+<summary><strong>Installation, settings and component reference</strong></summary>
+
+## Install or update manually
+
+Requires Wurm Unlimited, Java 8 and Ago's Client Mod Launcher. No server mod is
+required. Close the entire game client and WurmLauncher before installation.
+
+1. Back up bindings, waypoints, alarms, camera state and mod settings.
+   For existing Keybinder users, follow the migration instructions below.
+2. Rename old standalone loader descriptors from .properties to
+   .properties.disabled: WU-third_person_view, alarmclock, armor-material-colors,
+   highres-hud, highres-startup, keybinder, wurm-highres, wurm-waypointer,
+   wurm-vehicles-quick-turn and connectionfix.
+   Keep predecessor standalone healthbar/selectbar/fighting HUD disabled too.
+   Preserve their folders and user data; renamed descriptor settings are read.
+3. Extract wurm-hud-remastered.zip into WurmLauncher, merging mods and
+   replacing the Remastered descriptor and JAR if present.
+4. When manually upgrading from 0.10.4, remove
+   `mods/wurm-hud-remastered/wurm-hud-remastered-0.10.4.jar` once. For a
+   0.10.5, 0.10.6 or 0.10.7 build, remove its corresponding versioned JAR
+   in the same folder. Keep `wurm-hud-remastered.jar` and all saved data.
+   For earlier manual upgrades, remove the JAR matching the old version
+   (for example `wurm-hud-remastered-0.4.10.jar`) from that same folder.
+   The fixed JAR name is already in use in 0.10.8.
+5. Start through Client Mod Launcher.
+
+The ZIP contains exactly three files:
+
+    README.txt
+    mods/wurm-hud-remastered.properties
+    mods/wurm-hud-remastered/wurm-hud-remastered.jar
+
+One JAR contains all eleven components' code and their bundled resources.
+Resource activation follows each component's switch. Keep the existing
+`mods/wurm-hud-remastered/` directory during upgrades. The installer replaces
+only the loader descriptor and JAR in mods. Avatar2 remains a separate mod.
+
+## Moving from standalone Keybinder
+
+On the first start with Keybinder enabled, Remastered copies the default
+bindings, account states, backups and transfer files from `mods/keybinder/`
+into `mods/wurm-hud-remastered/keybinder/`. Keep the old folder until you
+have verified the migration. Explicit custom paths remain in effect.
+
+1. Close the entire game client and WurmLauncher. Make a backup outside the
+   installation folder of mods/keybinder and these settings files, if present:
+   mods/keybinder.properties (or mods/keybinder.properties.disabled),
+   mods/keybinder.config and ~/.chamomilo/mod-settings/keybinder.properties.
+   Here ~ means your user home directory, such as C:/Users/YourName on Windows.
+2. Check that the backup contains these data files:
+
+       mods/keybinder/keybinds.properties
+       mods/keybinder/keybinds.properties.accounts
+
+   The first file stores your binding definitions. The .accounts companion
+   stores which bindings are enabled for each account; older installations may
+   not have it. If you chose a custom Keybind file, back up that actual file
+   and its .accounts companion instead, and note the configured path.
+3. Rename only the standalone loader descriptor:
+   mods/keybinder.properties -> mods/keybinder.properties.disabled.
+   If it is already disabled, leave it disabled. Remastered reads settings from
+   the renamed descriptor, including a custom dataFile path. Preserve the
+   mods/keybinder folder and the settings files backed up in step 1.
+4. Follow the manual installation steps above, merging the ZIP into the same
+   WurmLauncher folder. The ZIP contains no saved bindings and does not replace
+   your Keybinder data files.
+5. Start through Client Mod Launcher. In Main menu > Wurm HUD Remastered, check
+   that Keybinder is enabled; if you change its module switch, restart the
+   entire client. Log in with your usual account and check the binding list,
+   assigned keys and enabled states before deleting any backup.
+
+If the list is empty, check Keybinder's Keybind file setting in the Remastered
+settings page against the new default or your custom file. A path change takes effect after
+a complete client restart and does not move or merge files. Close the client
+before copying or restoring data; keep the definitions and .accounts companion
+from the same backup together. Retain the original backup if you need to return
+to an older standalone version, because newer saves may use a newer format.
+
+For a different game folder or computer, copy the saved definitions and their
+.accounts companion, if present, into the corresponding location before
+starting the client. Preserve the settings from step 1 and check any custom
+path on the destination. Back up destination data before replacing it.
+
+To add old bindings to an existing Remastered collection, use Export all in
+the old Keybinder, if available, then Import file in Remastered and select the
+exported .keybinder file. Import file expects an exported .keybinder file, not
+keybinds.properties. Imported bindings start disabled for review. Check their
+keys, tools and targets, resolve key conflicts and enable the bindings you
+want to use. Exact item or world-object references may need to be selected
+again, especially for a different character or server.
+
+## Common settings and language
+
+Open Main menu > Wurm HUD Remastered or enter remastered settings in the console.
+The first row selects English, Brazilian Portuguese, German or Russian. Language
+changes apply immediately to the page and capable enabled components when the
+HUD is ready. Existing component-specific language coverage is preserved.
+
+The **SkloGraphics compatibility** group selects the 3rd person view, map,
+minimap and inventory windows independently. Each defaults to **Remastered**. Choose
+**SkloGraphics** to use that mod's implementation, or **Vanilla** for
+the original client behavior. Vanilla has no extra minimap. Restart the
+client completely after changing these choices.
+
+The inventory choice covers the player inventory, chests and bags together.
+Remastered inventory windows require the High-res HUD module and its inventory
+window switch. The Remastered camera requires the Third Person View module.
+Both Remastered maps use Waypointer. Disabling a required module leaves its default selection
+to SkloGraphics if available. Choosing a different map keeps waypoint tracking,
+deed search and compass features available. Use `minimap`, `minimap on` or
+`minimap off` in the console to control the Remastered minimap with any full
+map. Full map access through M and the game menu follows the map selection.
+
+Shared client integration delivers server events to observers before display filters. Examine metadata is tied to its outgoing request, exact target and recipient; an unrelated vehicle response cannot modify a selected creature. Managed wheel bindings, camera zoom and map/portrait scrolling have explicit ownership. Module switches still require a full restart.
+
+Module switches, including Launcher compatibility, Quick Turn and Connection Fix, precede the
+enabled components' settings.
+All modules default to enabled. Module switches apply after a complete client
+restart; a disabled module is not constructed and installs no hooks. Other
+settings identify immediate application or restart requirements.
+
+The default storage root is `mods/wurm-hud-remastered/` in WurmLauncher.
+It contains `remastered.properties` (language, module switches, UI state,
+camera, alarms and history), `keybinder/`, `waypointer/`, `highres-hud/`,
+`combat-knowledge/` and `diagnostics/`. Back up this folder before reinstalling.
+Each game installation has its own settings.
+
+On first use the shared file is imported from `~/.chamomilo/remastered.properties`
+if the destination is missing. Modules import missing legacy settings sections
+and copy their saved data once when enabled. New files take precedence. Old
+files stay untouched. Explicit custom data locations, native game files and
+the Sklo Launcher inbox retain their configured paths.
+
+Settings and language are local. With automatic updates enabled, Remastered
+checks GitHub for a new stable release at startup. Features such as Waypointer
+also use the network to retrieve map data.
+
+## Cumulative component guide
+
+### Keybinder
+
+Compared with the standalone baseline: [Keybinder v1.0.3](https://github.com/chamomilo/wurm-keybinder/releases/tag/v1.0.3).
+
+Create action chains, Quick menus and Multi variants on a key, with tool and
+target selection and the existing command catalogues.
+
+- The queue monitor recovers actions already running when a binding starts and
+  follows consecutive server timers. Current retains the sent command name and
+  shows the actual game timer phase in parentheses. A brass divider separates it
+  from planned actions in both expanded and collapsed views.
+- Tool and target details belong to a correlated outgoing single-target command.
+  Later tool selections or hover changes cannot rewrite the running row. Area
+  requests keep their sent tool and initial target in Current without a duplicate
+  planned row, including old bindings with only an area leaf. Repeated tile timers
+  retain that context, labelled Sent. Missing observations and conflicting or
+  expired matches show unknown
+  details. Uncertain matches cannot trigger a remembered queued cancellation;
+  clicking Current still explicitly stops the running action.
+- Captured menu actions retain their full server menu path, including nested
+  area commands. World targets use their display names and exact dispatched IDs.
+- The complete action catalogue and spell target declarations were audited.
+  Corrected contexts include crafting-window targets, ground equipment, trellis
+  sprouts, rift objects, conches, creature Cure spells and Stand up.
+- A server prayer charm can have a different action ID from built-in altar Pray.
+  Use Capture Action on its actual menu action. Captured Pray keeps that server
+  ID and exact target, uses empty hand and hides the irrelevant Tool field.
+- Rename executes without consuming a native action-queue slot or adding a
+  monitor row, including when the action queue is full.
+- Gameplay actions chosen from a catalogue reopen in the same catalogue with
+  their action, tool and target selections. This metadata survives duplication
+  and export/import. Existing Custom steps stay custom until explicitly changed.
+
+Keybinder preferences are saved in the shared configuration. The old
+`mods/keybinder.config` is a read-only import source. The HUD tag is inside
+the Remastered JAR.
+
+### Waypointer
+
+Compared with the standalone baseline: [Waypointer v1.10.11](https://github.com/chamomilo/wurm-waypointer/releases/tag/v1.10.11).
+
+Keep waypoints, compass navigation, the full map and minimap, deeds and highways,
+tracking, Loot Maps, archaeology, scanners and creature/tile highlights. Large
+lists retain viewport-based controls, filtering, sorting and bulk actions.
+
+- Tree Hunter replaces the single Overaged trees rule with a compact framed
+  panel, five multi-select filters, a colour picker and one On/Off switch.
+  Match age, pruning, harvest, sprouting and species using native tree data
+  already received by the client. Chosen filters and colour persist.
+- Native modern and legacy render queues skip an indexed draw when its index
+  data is unavailable in both GPU and CPU memory. Healthy draws and native
+  callbacks continue. This contains the reported shadow-map null-buffer crash;
+  it does not identify or repair the producer of missing geometry.
+- Coalesced incidents are written by the existing diagnostics worker to
+  mods/wurm-hud-remastered/waypointer/waypointer-diagnostics-*.log, without render-thread file IO.
+- Moving-creature classification reuses fixed parsing data and bounded tracking
+  identities to reduce temporary allocations and GC pressure. Existing tracking
+  IDs, account/server isolation, modifier rules and saved records are preserved.
+- Diagnostics distinguish client ticks, render queues and frame output. A
+  background worker can capture the active stack during a long call. Brief black
+  flashes or reappearance of older frames still need live verification; this
+  release does not claim a confirmed repair of their presentation/GPU cause.
+
+Open Waypointer with its compass. General settings are now in Main menu >
+Wurm HUD Remastered. The default waypoint files, maps, deeds, archaeology data
+and navigation logs are imported from `wurm-waypointer-data/` and
+`mods/wurm-waypointer/` into `mods/wurm-hud-remastered/waypointer/`.
+Network-backed map and deed features retain their existing behaviour.
+
+### High-res HUD
+
+Compared with the standalone baseline: [High-res HUD v0.8.7](https://github.com/chamomilo/Wurm-HighRes-HUD/releases/tag/v0.8.7).
+
+The unified Inventory, Containers, Character, Chat, Events, Build/recipes,
+Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
+
+- K opens the skill browser with cards for all 138 skills, groups and
+  characteristics. Double-click a skill or use Build skill help to open its card.
+  Cards include Overview, Status, Actions, Skillgain, Titles, Relations and Wiki,
+  themed artwork and links to related cards. Action tables compare the current
+  value with skill milestones. Skillgain separates gain chance and gain amount,
+  and lists current influencing factors. Status identifies calculation inputs.
+- Enabled Remastered windows override overlapping SkloGraphics presentation.
+  Chat and Events retain native channel models, history, input and saved bounds.
+  Remastered controls and assets come from the UI embedded in its own JAR.
+- Native offscreen-buffer cleanup retires each GPU allocation once, including
+  when Offscreen and FBO finalizers run in different GC cycles. It preserves
+  shared scene-depth textures and the separate texture/renderbuffer namespaces.
+  This prevents a late finalizer from deleting newer resources with reused
+  numeric handles. The hook applies when High-res HUD is enabled; disappearance
+  of the reported world-only black/stale-frame flashes still needs live testing.
+- Pin any carried inventory or equipment item, including nested bag contents,
+  through Pin to HUD in its normal context menu. One left click activates the
+  exact item as a tool; a double click opens a container. Right click keeps its
+  native actions and adds Unpin from HUD, Small (44 px) and Medium (70 px).
+  Large (102 px) uses the matching 64 px catalogue icon at 96 px inside
+  the frame. Items with only a stock or older 32 px icon omit Large.
+- Pins can be dragged and retain item IDs, sizes and positions per server and
+  character. Unavailable items keep their saved shortcut. A selected pin has
+  a green inner outline, a clockwise travelling bright segment, a lower marker
+  and a translucent face. Selecting another world object or inventory row clears
+  this state; activating the item again by pin, inventory or hotkey restores it.
+- Repeated Build/Continue clicks and numbered Build queue buttons reserve exact
+  item IDs and required masses up to the character's action limit. A numbered
+  batch is rejected as a whole if stock or free slots are insufficient. Tools
+  remain reusable. Reservations survive intermediate results and appended
+  actions, then clear when the queue finishes or is cancelled.
+- Auto-pick includes suitable materials inside bags and surplus stock for
+  multiple crafts, while preserving manual choices and avoiding duplicates.
+  The native hand is added automatically for recipes that need it. Mortar uses
+  1 kg each of clay and sand; liquid ingredients reserve only the required mass.
+- Glowing server-added metal name prefixes are recognized. Actual temperature,
+  mass and the chosen result metal still determine whether material is usable.
+- Metal recipe variants share one catalogue row. Multiple options use a localized
+  metal suffix; a single option shows its metal and is selected immediately.
+  Only catalogued metals are offered. Selection switches the concrete recipe,
+  requirements and model, including gold/silver altars. Material-neutral
+  assemblies inherit their parts' options; alloy inputs keep their own metals.
+- For an unfinished item, select a row in Remaining to finish or a material
+  in the store. Continue and queue buttons keep using that component type until
+  another is chosen. If it runs out, crafting stops. Reordering the store
+  restores automatic selection. An altar can be left needing only its bowl.
+- Crafting separates material rarity inheritance from random rarity. Drum Roll
+  chance shows the inactive window-opening rate, 1/3600 per second. The random
+  outcomes in an active window display Rare 48%, Supreme 4%, Fantastic 0.01%.
+  Rare materials do not turn the window-opening trigger into a guaranteed event.
+- Recipe catalogue text is 15 px. The selected row's magnifier copies its name
+  into name search. Inventory, store and catalogue search fields have a brighter
+  orange surface and an amber focus marker. Auto-pick and empty-store help are
+  easier to find and support all four interface languages.
+- Independent minus/plus controls change window reading text in one-pixel steps
+  within +/-2 px. Buttons keep their dimensions. Chat/Events have compact 32 px
+  opacity controls. Existing per-window opacity and minimized channel strips
+  remain available.
+
+The bundled 2702-recipe catalogue remains a manual Sklotopolis Novus snapshot;
+unfinished requirements follow the server. Existing pins, portrait overrides
+and combat knowledge are imported into Remastered. Required default resources load from
+the single JAR; no loose portrait profile file is installed.
+
+### Alarm Clock
+
+Compared with the standalone baseline: [Alarm Clock v0.3.10](https://github.com/chamomilo/wurm-alarm-clock/releases/tag/v0.3.10).
+
+Keep food, water, prayer, meditation, Favor and custom reminders, including
+All on / All off, saved preferences, chimes and reminders while the list is closed.
+
+- The alarm window displays actual game time and adds Lock time with separate
+  HH:MM fields. ASCII digits, hours 0-23 and minutes 0-59 are validated. The
+  initial lock value is 12:00, with locking off. Valid edits apply immediately.
+- TimeLock changes the local sky and lighting while the real calendar and alarm
+  deadlines continue. Turning it off immediately restores the normal sky.
+- The draggable brass HUD clock has 42 px and 84 px size choices, scaled for the
+  viewport. Independent hands follow real game time, including fractional hour
+  movement, while a time lock is active. Ringing reminders use the same artwork.
+- Hover shows actual time, optional locked time, then enabled alarms and their
+  countdowns. Food, water and Favor show their condition when no exact countdown
+  is available. Time digits and editors use aligned, centred 20 px body text.
+
+New controls and hints support English, Brazilian Portuguese, German and
+Russian. Clock and lock preferences are saved beside the existing alarms.
+
+### Third Person View
+
+Compared with the standalone baseline: [Third Person View v0.5.0](https://github.com/chamomilo/WU-3rd-person-view/releases/tag/v0.5.0).
+
+The published camera behaviour is preserved: third person, held orbit, flying
+freelook, smooth zoom, head animation, collision handling and the existing tp
+console commands. Its Keybinder command catalogue remains available when the
+camera and Keybinder modules are enabled.
+
+- Camera settings now appear in the common local Remastered page. The camera
+  view, zoom, orbit direction, existing overrides and saved state are retained.
+- One restart-only module switch controls construction and hook installation.
+  Disable it and restart the whole client to omit the camera completely.
+- The embedded component keeps the original camera commands and uses the
+  shared updater and settings file.
+
+No new camera modes or gameplay changes are introduced beyond the published
+camera release. A legacy state.properties is read only to import missing camera state.
+
+### High-res Icons
+
+Compared with the standalone baseline: [High-res Icons v0.2.5](https://github.com/chamomilo/wurm-high-res-icons/releases/tag/v0.2.5).
+
+Detailed 32 x 32 runtime item icons retain material colours, animated rarity
+highlights and magic shimmer across supported item views.
+
+- The completed old and modern fishing collections add distinct rods, poles,
+  lines, hooks, landing net, reel components and assembled reels. Material masks
+  preserve cotton line, stone sinkers, leather grips and fixed fittings.
+- Finished tools and separate parts have matching artwork: mallet, hammer,
+  pickaxe, rake and shovel, with distinct wooden/metal shovel blades. The rake
+  uses six widely spaced teeth. Leatherworking knife and blade are separated
+  from cutlery; the stone chisel follows the metal stone-cutting tool.
+- Training equipment, weapons, ammunition and unfinished parts have additional
+  artwork, including different axe/maul sizes and heads. Sickle and blade follow
+  the curved game model and wrapped grip. Separate short-bow states are selected
+  only when the client supplies a distinguishing name or model marker.
+- Shared icons are resolved using confirmed names, models or standard weights.
+  Ambiguous renamed items and generic recipe labels keep the existing icon.
+- Runtime icons, mappings and masks are embedded under the module's own prefix
+  in the sole Remastered JAR. The module switch controls resource activation;
+  saved icon, material and effect settings remain compatible.
+
+The runtime catalogue includes 3,502 reviewed artwork families (1,275 item and
+2,227 world-object families), each at 64/32/16 px with the applicable material masks.
+Paintings share a framed landscape icon, and cargo variants use model information
+when the client supplies it.
+Food preparation names, named piles, fillets and fixed recipe results reuse
+their reviewed artwork. Server-generated names also have additional bindings
+for lamps, trellises, fishing rods and Novus crafting results.
+Exact native metadata selects the artwork; ambiguous or unavailable matches
+retain the existing icon. New artwork continues in the separate development
+library. Masters, source references and unfinished masks are excluded from ZIPs.
+
+### Material Colors
+
+Compared with the standalone baseline: [Material Colors v0.5.3](https://github.com/chamomilo/wurm-material-colors/releases/tag/v0.5.3).
+
+Supported world equipment, held/dropped items, shields, helmets, worn armour,
+wooden furniture, containers, parts, piles and vehicles retain material colours.
+
+- The supported SkloGraphics configuration now uses palettes and masks only.
+  Keep 14 metal and 26 wood palettes, reviewed world masks, neutral armour and
+  plank textures, and worn plate/chain material colouring.
+- Remove Material Colors' reflections, glints, cave-light compensation, custom
+  shaders and reflection metadata in opacity/player atlases. SkloGraphics owns
+  those effects; Wurm keeps its normal shader programs and texture compositor.
+- Remove obsolete reflection controls and custom pack selection so old saved
+  options cannot reactivate a shader pack. The reviewed bundled masks load from
+  the module's embedded resource prefix. Existing custom/stock masks take
+  precedence where supported; fabric, leather and painted details are preserved.
+
+Existing palette/mask settings and user data remain in use. Complete client
+restart is required to stop hooks left in a previous standalone session.
+
+### Startup Screen
+
+Compared with the standalone baseline: [Startup Screen v0.5.2](https://github.com/chamomilo/wurm-highres-startup/releases/tag/v0.5.2).
+
+Illustrated 1920 x 1080 JPEG loading screens retain the native loading text,
+progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain supported.
+
+- The twenty-image collection includes credited Sklotopolis scenes:
+  A Day of Climbing (FlpSilva), Avallone Docks (Encode), and A Fine Work (Mlemow),
+  whose pinto horse looks into the dug pit, plus Need a brew ? (Wolfbane),
+  showing a copper-still cellar. Troll King Slayer (Cudlekinz) adds an arena
+  battle with a gold title and the credit Cudlekinz | Sklotopolis.
+  Silverlake sermons at Revival event (Opene/Sklotopolis) preserves the Revival
+  congregation after removing the source screenshot's interface. Death
+  (Red Leaf | Sklotopolis) uses a deep abyss, layered clouds and falling fragments.
+  Cathedral at Draynor Village (Spyrian, Infinity 6 server of Sklotopolis) shows
+  the exterior and interior consecutively. Horses looking so... (Heather)
+  shows two grey horses looking back at a third in a forest paddock.
+  Titles and source credits are on the images and preserved with the
+  embedded collection.
+- Choose a named screen or Random. Left-click the loading background to
+  advance without waiting for the timer. The cathedral views get 2.5 seconds
+  each and stay together. Selecting the cathedral by name holds on its interior
+  after the first transition. Other named scenes stay fixed. Random starts with a
+  never-shown or least-recently-shown usable image. Subsequent slides normally get
+  five seconds and exclude images
+  shown this loading session, then prefer those not shown on today's local date.
+  If needed, today's images return; after exhausting the session, its flags reset
+  and rotation continues. Reconnect begins a new loading session. The common
+  config stores each actual presentation's UTC timestamp and current-session
+  flag. Fixed selections are recorded too; discarded prefetch is never recorded.
+- Images decode asynchronously and load directly from the single Remastered
+  JAR. Settings are on the common local page and apply after a full restart.
+
+Existing screen preferences remain compatible. No separate image JAR or loose
+startup image directory is needed.
+
+Compact PNG artwork keeps source alpha and window opacity. The pin is
+256 x 234, the clock and compass layers are 256 x 256, and shared
+material tiles repeat at 128 x 128. Native frames, buttons and icon
+atlas geometry are preserved. Other PNGs use lossless compression.
+The Full HD loading images use baseline JPEG encoding.
+
+### Quick Turn
+
+Quick Turn 1.0.1 is integrated with a separate On/Off block in Remastered settings.
+The switch requires a complete client restart; disabled modules install no hooks.
+Cart/wagon, hitch, rider and particle presentation retain the original behavior.
+Native movement, collision, camera and outgoing packets remain under game control.
+Boats, ridden creatures, dragged carts and passenger-only seats are excluded.
+Legacy numeric tuning is read, while the Remastered switch owns startup enablement.
+The existing vqt status/on/off commands remain temporary session controls and are
+available in Keybinder with localized captions. Disable the standalone descriptor.
+
+### Connection Fix
+
+Connection Fix is on by default. When the server closes the TCP connection,
+Remastered sends that event through Wurm's normal disconnect handling. The
+Connection Fix switch takes effect after a complete client restart. If present,
+rename `mods/connectionfix.properties` to `connectionfix.properties.disabled`
+before starting the suite.
+
+## Validation and source
+
+The release build checks component regressions, native UI/input/layout probes,
+four-language layouts, geometry, resource bytes and activation isolation. It
+also runs fresh packaged shared-loader scenarios and the complete
+actual ModLoader lifecycle with all components enabled and all disabled.
+The SDK is pinned to high-res UI 0.4.15 and embedded exactly once, retaining
+font and component notices. The ZIP whitelist is checked against all three files.
+
+Each component has a README.remastered.md in its features directory with the
+same cumulative guide. This public repository contains documentation and the
+installation ZIP. Full project sources and development research remain local.
+Use this root guide for Remastered installation, settings and package contents.
+
+Sources, research, previews, experimental icon caches and disposable files are
+excluded from the installation ZIP. Required licence notices remain in the JAR.
+Live GPU rendering and server gameplay require manual verification in the game.
+
+
+## Interface compatibility
+
+Enabled Remastered interfaces take priority over overlapping SkloGraphics UI.
+SkloGraphics remains responsible for other interfaces and world rendering.
+Remastered ownership is checked with the supplied SkloGraphics in both hook
+orders using only the embedded Remastered UI. Native IDs, inventory
+models, chat history/input and server form answers are retained.
+
+K and the Skills menu open the Remastered skill browser. Build skill help opens
+the corresponding card. Rename forms, Journal entry pages, standalone Character,
+Equipment and the native Menu bar use the shared presentation. Mod-owned text
+supports English, Brazilian Portuguese, German and Russian. Original server
+content, player/item names and external Wiki text retain their original wording.
+
+</details>
+
+<details>
+<summary><strong>Release history</strong></summary>
+
+## Changes in 0.13.0
+
+- Choose Remastered, SkloGraphics or Vanilla separately for third-person view,
+  the map, the minimap and inventory windows. Open **Main menu → Wurm HUD
+  Remastered → SkloGraphics compatibility** and restart the client after
+  changing your choices. Inventory windows include chests and bags.
+- The Build Menu now treats the Christmas tree recipe as requiring a whole
+  tree and selects the required wood automatically.
 
 ## Changes in 0.12.1
 
@@ -553,456 +1610,4 @@ startup screens retain the integrated updates described in the sections below.
 
 [Download the latest ZIP](https://github.com/chamomilo/wurm-hud-remastered/releases/latest)
 
-## Install or update manually
-
-Requires Wurm Unlimited, Java 8 and Ago's Client Mod Launcher. No server mod is
-required. Close the entire game client and WurmLauncher before installation.
-
-1. Back up bindings, waypoints, alarms, camera state and mod settings.
-   For existing Keybinder users, follow the migration instructions below.
-2. Rename old standalone loader descriptors from .properties to
-   .properties.disabled: WU-third_person_view, alarmclock, armor-material-colors,
-   highres-hud, highres-startup, keybinder, wurm-highres, wurm-waypointer,
-   wurm-vehicles-quick-turn and connectionfix.
-   Keep predecessor standalone healthbar/selectbar/fighting HUD disabled too.
-   Preserve their folders and user data; renamed descriptor settings are read.
-3. Extract wurm-hud-remastered.zip into WurmLauncher, merging mods and
-   replacing the Remastered descriptor and JAR if present.
-4. When manually upgrading from 0.10.4, remove
-   `mods/wurm-hud-remastered/wurm-hud-remastered-0.10.4.jar` once. For a
-   0.10.5, 0.10.6 or 0.10.7 build, remove its corresponding versioned JAR
-   in the same folder. Keep `wurm-hud-remastered.jar` and all saved data.
-   For earlier manual upgrades, remove the JAR matching the old version
-   (for example `wurm-hud-remastered-0.4.10.jar`) from that same folder.
-   The fixed JAR name is already in use in 0.10.8.
-5. Start through Client Mod Launcher.
-
-The ZIP contains exactly three files:
-
-    README.txt
-    mods/wurm-hud-remastered.properties
-    mods/wurm-hud-remastered/wurm-hud-remastered.jar
-
-One JAR contains all eleven components' code and their bundled resources.
-Resource activation follows each component's switch. Keep the existing
-`mods/wurm-hud-remastered/` directory during upgrades. The installer replaces
-only the loader descriptor and JAR in mods. Avatar2 remains a separate mod.
-
-## Moving from standalone Keybinder
-
-On the first start with Keybinder enabled, Remastered copies the default
-bindings, account states, backups and transfer files from `mods/keybinder/`
-into `mods/wurm-hud-remastered/keybinder/`. Keep the old folder until you
-have verified the migration. Explicit custom paths remain in effect.
-
-1. Close the entire game client and WurmLauncher. Make a backup outside the
-   installation folder of mods/keybinder and these settings files, if present:
-   mods/keybinder.properties (or mods/keybinder.properties.disabled),
-   mods/keybinder.config and ~/.chamomilo/mod-settings/keybinder.properties.
-   Here ~ means your user home directory, such as C:/Users/YourName on Windows.
-2. Check that the backup contains these data files:
-
-       mods/keybinder/keybinds.properties
-       mods/keybinder/keybinds.properties.accounts
-
-   The first file stores your binding definitions. The .accounts companion
-   stores which bindings are enabled for each account; older installations may
-   not have it. If you chose a custom Keybind file, back up that actual file
-   and its .accounts companion instead, and note the configured path.
-3. Rename only the standalone loader descriptor:
-   mods/keybinder.properties -> mods/keybinder.properties.disabled.
-   If it is already disabled, leave it disabled. Remastered reads settings from
-   the renamed descriptor, including a custom dataFile path. Preserve the
-   mods/keybinder folder and the settings files backed up in step 1.
-4. Follow the manual installation steps above, merging the ZIP into the same
-   WurmLauncher folder. The ZIP contains no saved bindings and does not replace
-   your Keybinder data files.
-5. Start through Client Mod Launcher. In Main menu > Wurm HUD Remastered, check
-   that Keybinder is enabled; if you change its module switch, restart the
-   entire client. Log in with your usual account and check the binding list,
-   assigned keys and enabled states before deleting any backup.
-
-If the list is empty, check Keybinder's Keybind file setting in the Remastered
-settings page against the new default or your custom file. A path change takes effect after
-a complete client restart and does not move or merge files. Close the client
-before copying or restoring data; keep the definitions and .accounts companion
-from the same backup together. Retain the original backup if you need to return
-to an older standalone version, because newer saves may use a newer format.
-
-For a different game folder or computer, copy the saved definitions and their
-.accounts companion, if present, into the corresponding location before
-starting the client. Preserve the settings from step 1 and check any custom
-path on the destination. Back up destination data before replacing it.
-
-To add old bindings to an existing Remastered collection, use Export all in
-the old Keybinder, if available, then Import file in Remastered and select the
-exported .keybinder file. Import file expects an exported .keybinder file, not
-keybinds.properties. Imported bindings start disabled for review. Check their
-keys, tools and targets, resolve key conflicts and enable the bindings you
-want to use. Exact item or world-object references may need to be selected
-again, especially for a different character or server.
-
-## Common settings and language
-
-Open Main menu > Wurm HUD Remastered or enter remastered settings in the console.
-The first row selects English, Brazilian Portuguese, German or Russian. Language
-changes apply immediately to the page and capable enabled components when the
-HUD is ready. Existing component-specific language coverage is preserved.
-
-Shared client integration delivers server events to observers before display filters. Examine metadata is tied to its outgoing request, exact target and recipient; an unrelated vehicle response cannot modify a selected creature. Managed wheel bindings, camera zoom and map/portrait scrolling have explicit ownership. Module switches still require a full restart.
-
-Module switches, including Launcher compatibility, Quick Turn and Connection Fix, precede the
-enabled components' settings.
-All modules default to enabled. Module switches apply after a complete client
-restart; a disabled module is not constructed and installs no hooks. Other
-settings identify immediate application or restart requirements.
-
-The default storage root is `mods/wurm-hud-remastered/` in WurmLauncher.
-It contains `remastered.properties` (language, module switches, UI state,
-camera, alarms and history), `keybinder/`, `waypointer/`, `highres-hud/`,
-`combat-knowledge/` and `diagnostics/`. Back up this folder before reinstalling.
-Each game installation has its own settings.
-
-On first use the shared file is imported from `~/.chamomilo/remastered.properties`
-if the destination is missing. Modules import missing legacy settings sections
-and copy their saved data once when enabled. New files take precedence. Old
-files stay untouched. Explicit custom data locations, native game files and
-the Sklo Launcher inbox retain their configured paths.
-
-Settings and language are local. With automatic updates enabled, Remastered
-checks GitHub for a new stable release at startup. Features such as Waypointer
-also use the network to retrieve map data.
-
-## Cumulative component guide
-
-### Keybinder
-
-Compared with the standalone baseline: [Keybinder v1.0.3](https://github.com/chamomilo/wurm-keybinder/releases/tag/v1.0.3).
-
-Create action chains, Quick menus and Multi variants on a key, with tool and
-target selection and the existing command catalogues.
-
-- The queue monitor recovers actions already running when a binding starts and
-  follows consecutive server timers. Current retains the sent command name and
-  shows the actual game timer phase in parentheses. A brass divider separates it
-  from planned actions in both expanded and collapsed views.
-- Tool and target details belong to a correlated outgoing single-target command.
-  Later tool selections or hover changes cannot rewrite the running row. Area
-  requests keep their sent tool and initial target in Current without a duplicate
-  planned row, including old bindings with only an area leaf. Repeated tile timers
-  retain that context, labelled Sent. Missing observations and conflicting or
-  expired matches show unknown
-  details. Uncertain matches cannot trigger a remembered queued cancellation;
-  clicking Current still explicitly stops the running action.
-- Captured menu actions retain their full server menu path, including nested
-  area commands. World targets use their display names and exact dispatched IDs.
-- The complete action catalogue and spell target declarations were audited.
-  Corrected contexts include crafting-window targets, ground equipment, trellis
-  sprouts, rift objects, conches, creature Cure spells and Stand up.
-- A server prayer charm can have a different action ID from built-in altar Pray.
-  Use Capture Action on its actual menu action. Captured Pray keeps that server
-  ID and exact target, uses empty hand and hides the irrelevant Tool field.
-- Rename executes without consuming a native action-queue slot or adding a
-  monitor row, including when the action queue is full.
-- Gameplay actions chosen from a catalogue reopen in the same catalogue with
-  their action, tool and target selections. This metadata survives duplication
-  and export/import. Existing Custom steps stay custom until explicitly changed.
-
-Keybinder preferences are saved in the shared configuration. The old
-`mods/keybinder.config` is a read-only import source. The HUD tag is inside
-the Remastered JAR.
-
-### Waypointer
-
-Compared with the standalone baseline: [Waypointer v1.10.11](https://github.com/chamomilo/wurm-waypointer/releases/tag/v1.10.11).
-
-Keep waypoints, compass navigation, the full map and minimap, deeds and highways,
-tracking, Loot Maps, archaeology, scanners and creature/tile highlights. Large
-lists retain viewport-based controls, filtering, sorting and bulk actions.
-
-- Tree Hunter replaces the single Overaged trees rule with a compact framed
-  panel, five multi-select filters, a colour picker and one On/Off switch.
-  Match age, pruning, harvest, sprouting and species using native tree data
-  already received by the client. Chosen filters and colour persist.
-- Native modern and legacy render queues skip an indexed draw when its index
-  data is unavailable in both GPU and CPU memory. Healthy draws and native
-  callbacks continue. This contains the reported shadow-map null-buffer crash;
-  it does not identify or repair the producer of missing geometry.
-- Coalesced incidents are written by the existing diagnostics worker to
-  mods/wurm-hud-remastered/waypointer/waypointer-diagnostics-*.log, without render-thread file IO.
-- Moving-creature classification reuses fixed parsing data and bounded tracking
-  identities to reduce temporary allocations and GC pressure. Existing tracking
-  IDs, account/server isolation, modifier rules and saved records are preserved.
-- Diagnostics distinguish client ticks, render queues and frame output. A
-  background worker can capture the active stack during a long call. Brief black
-  flashes or reappearance of older frames still need live verification; this
-  release does not claim a confirmed repair of their presentation/GPU cause.
-
-Open Waypointer with its compass. General settings are now in Main menu >
-Wurm HUD Remastered. The default waypoint files, maps, deeds, archaeology data
-and navigation logs are imported from `wurm-waypointer-data/` and
-`mods/wurm-waypointer/` into `mods/wurm-hud-remastered/waypointer/`.
-Network-backed map and deed features retain their existing behaviour.
-
-### High-res HUD
-
-Compared with the standalone baseline: [High-res HUD v0.8.7](https://github.com/chamomilo/Wurm-HighRes-HUD/releases/tag/v0.8.7).
-
-The unified Inventory, Containers, Character, Chat, Events, Build/recipes,
-Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
-
-- K opens the skill browser with cards for all 138 skills, groups and
-  characteristics. Double-click a skill or use Build skill help to open its card.
-  Cards include Overview, Status, Actions, Skillgain, Titles, Relations and Wiki,
-  themed artwork and links to related cards. Action tables compare the current
-  value with skill milestones. Skillgain separates gain chance and gain amount,
-  and lists current influencing factors. Status identifies calculation inputs.
-- Enabled Remastered windows override overlapping SkloGraphics presentation.
-  Chat and Events retain native channel models, history, input and saved bounds.
-  Remastered controls and assets come from the UI embedded in its own JAR.
-- Native offscreen-buffer cleanup retires each GPU allocation once, including
-  when Offscreen and FBO finalizers run in different GC cycles. It preserves
-  shared scene-depth textures and the separate texture/renderbuffer namespaces.
-  This prevents a late finalizer from deleting newer resources with reused
-  numeric handles. The hook applies when High-res HUD is enabled; disappearance
-  of the reported world-only black/stale-frame flashes still needs live testing.
-- Pin any carried inventory or equipment item, including nested bag contents,
-  through Pin to HUD in its normal context menu. One left click activates the
-  exact item as a tool; a double click opens a container. Right click keeps its
-  native actions and adds Unpin from HUD, Small (44 px) and Medium (70 px).
-  Large (102 px) uses the matching 64 px catalogue icon at 96 px inside
-  the frame. Items with only a stock or older 32 px icon omit Large.
-- Pins can be dragged and retain item IDs, sizes and positions per server and
-  character. Unavailable items keep their saved shortcut. A selected pin has
-  a green inner outline, a clockwise travelling bright segment, a lower marker
-  and a translucent face. Selecting another world object or inventory row clears
-  this state; activating the item again by pin, inventory or hotkey restores it.
-- Repeated Build/Continue clicks and numbered Build queue buttons reserve exact
-  item IDs and required masses up to the character's action limit. A numbered
-  batch is rejected as a whole if stock or free slots are insufficient. Tools
-  remain reusable. Reservations survive intermediate results and appended
-  actions, then clear when the queue finishes or is cancelled.
-- Auto-pick includes suitable materials inside bags and surplus stock for
-  multiple crafts, while preserving manual choices and avoiding duplicates.
-  The native hand is added automatically for recipes that need it. Mortar uses
-  1 kg each of clay and sand; liquid ingredients reserve only the required mass.
-- Glowing server-added metal name prefixes are recognized. Actual temperature,
-  mass and the chosen result metal still determine whether material is usable.
-- Metal recipe variants share one catalogue row. Multiple options use a localized
-  metal suffix; a single option shows its metal and is selected immediately.
-  Only catalogued metals are offered. Selection switches the concrete recipe,
-  requirements and model, including gold/silver altars. Material-neutral
-  assemblies inherit their parts' options; alloy inputs keep their own metals.
-- For an unfinished item, select a row in Remaining to finish or a material
-  in the store. Continue and queue buttons keep using that component type until
-  another is chosen. If it runs out, crafting stops. Reordering the store
-  restores automatic selection. An altar can be left needing only its bowl.
-- Crafting separates material rarity inheritance from random rarity. Drum Roll
-  chance shows the inactive window-opening rate, 1/3600 per second. The random
-  outcomes in an active window display Rare 48%, Supreme 4%, Fantastic 0.01%.
-  Rare materials do not turn the window-opening trigger into a guaranteed event.
-- Recipe catalogue text is 15 px. The selected row's magnifier copies its name
-  into name search. Inventory, store and catalogue search fields have a brighter
-  orange surface and an amber focus marker. Auto-pick and empty-store help are
-  easier to find and support all four interface languages.
-- Independent minus/plus controls change window reading text in one-pixel steps
-  within +/-2 px. Buttons keep their dimensions. Chat/Events have compact 32 px
-  opacity controls. Existing per-window opacity and minimized channel strips
-  remain available.
-
-The bundled 2702-recipe catalogue remains a manual Sklotopolis Novus snapshot;
-unfinished requirements follow the server. Existing pins, portrait overrides
-and combat knowledge are imported into Remastered. Required default resources load from
-the single JAR; no loose portrait profile file is installed.
-
-### Alarm Clock
-
-Compared with the standalone baseline: [Alarm Clock v0.3.10](https://github.com/chamomilo/wurm-alarm-clock/releases/tag/v0.3.10).
-
-Keep food, water, prayer, meditation, Favor and custom reminders, including
-All on / All off, saved preferences, chimes and reminders while the list is closed.
-
-- The alarm window displays actual game time and adds Lock time with separate
-  HH:MM fields. ASCII digits, hours 0-23 and minutes 0-59 are validated. The
-  initial lock value is 12:00, with locking off. Valid edits apply immediately.
-- TimeLock changes the local sky and lighting while the real calendar and alarm
-  deadlines continue. Turning it off immediately restores the normal sky.
-- The draggable brass HUD clock has 42 px and 84 px size choices, scaled for the
-  viewport. Independent hands follow real game time, including fractional hour
-  movement, while a time lock is active. Ringing reminders use the same artwork.
-- Hover shows actual time, optional locked time, then enabled alarms and their
-  countdowns. Food, water and Favor show their condition when no exact countdown
-  is available. Time digits and editors use aligned, centred 20 px body text.
-
-New controls and hints support English, Brazilian Portuguese, German and
-Russian. Clock and lock preferences are saved beside the existing alarms.
-
-### Third Person View
-
-Compared with the standalone baseline: [Third Person View v0.5.0](https://github.com/chamomilo/WU-3rd-person-view/releases/tag/v0.5.0).
-
-The published camera behaviour is preserved: third person, held orbit, flying
-freelook, smooth zoom, head animation, collision handling and the existing tp
-console commands. Its Keybinder command catalogue remains available when the
-camera and Keybinder modules are enabled.
-
-- Camera settings now appear in the common local Remastered page. The camera
-  view, zoom, orbit direction, existing overrides and saved state are retained.
-- One restart-only module switch controls construction and hook installation.
-  Disable it and restart the whole client to omit the camera completely.
-- The embedded component keeps the original camera commands and uses the
-  shared updater and settings file.
-
-No new camera modes or gameplay changes are introduced beyond the published
-camera release. A legacy state.properties is read only to import missing camera state.
-
-### High-res Icons
-
-Compared with the standalone baseline: [High-res Icons v0.2.5](https://github.com/chamomilo/wurm-high-res-icons/releases/tag/v0.2.5).
-
-Detailed 32 x 32 runtime item icons retain material colours, animated rarity
-highlights and magic shimmer across supported item views.
-
-- The completed old and modern fishing collections add distinct rods, poles,
-  lines, hooks, landing net, reel components and assembled reels. Material masks
-  preserve cotton line, stone sinkers, leather grips and fixed fittings.
-- Finished tools and separate parts have matching artwork: mallet, hammer,
-  pickaxe, rake and shovel, with distinct wooden/metal shovel blades. The rake
-  uses six widely spaced teeth. Leatherworking knife and blade are separated
-  from cutlery; the stone chisel follows the metal stone-cutting tool.
-- Training equipment, weapons, ammunition and unfinished parts have additional
-  artwork, including different axe/maul sizes and heads. Sickle and blade follow
-  the curved game model and wrapped grip. Separate short-bow states are selected
-  only when the client supplies a distinguishing name or model marker.
-- Shared icons are resolved using confirmed names, models or standard weights.
-  Ambiguous renamed items and generic recipe labels keep the existing icon.
-- Runtime icons, mappings and masks are embedded under the module's own prefix
-  in the sole Remastered JAR. The module switch controls resource activation;
-  saved icon, material and effect settings remain compatible.
-
-The runtime catalogue includes 3,502 reviewed artwork families (1,275 item and
-2,227 world-object families), each at 64/32/16 px with the applicable material masks.
-Paintings share a framed landscape icon, and cargo variants use model information
-when the client supplies it.
-Food preparation names, named piles, fillets and fixed recipe results reuse
-their reviewed artwork. Server-generated names also have additional bindings
-for lamps, trellises, fishing rods and Novus crafting results.
-Exact native metadata selects the artwork; ambiguous or unavailable matches
-retain the existing icon. New artwork continues in the separate development
-library. Masters, source references and unfinished masks are excluded from ZIPs.
-
-### Material Colors
-
-Compared with the standalone baseline: [Material Colors v0.5.3](https://github.com/chamomilo/wurm-material-colors/releases/tag/v0.5.3).
-
-Supported world equipment, held/dropped items, shields, helmets, worn armour,
-wooden furniture, containers, parts, piles and vehicles retain material colours.
-
-- The supported SkloGraphics configuration now uses palettes and masks only.
-  Keep 14 metal and 26 wood palettes, reviewed world masks, neutral armour and
-  plank textures, and worn plate/chain material colouring.
-- Remove Material Colors' reflections, glints, cave-light compensation, custom
-  shaders and reflection metadata in opacity/player atlases. SkloGraphics owns
-  those effects; Wurm keeps its normal shader programs and texture compositor.
-- Remove obsolete reflection controls and custom pack selection so old saved
-  options cannot reactivate a shader pack. The reviewed bundled masks load from
-  the module's embedded resource prefix. Existing custom/stock masks take
-  precedence where supported; fabric, leather and painted details are preserved.
-
-Existing palette/mask settings and user data remain in use. Complete client
-restart is required to stop hooks left in a previous standalone session.
-
-### Startup Screen
-
-Compared with the standalone baseline: [Startup Screen v0.5.2](https://github.com/chamomilo/wurm-highres-startup/releases/tag/v0.5.2).
-
-Illustrated 1920 x 1080 JPEG loading screens retain the native loading text,
-progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain supported.
-
-- The twenty-image collection includes credited Sklotopolis scenes:
-  A Day of Climbing (FlpSilva), Avallone Docks (Encode), and A Fine Work (Mlemow),
-  whose pinto horse looks into the dug pit, plus Need a brew ? (Wolfbane),
-  showing a copper-still cellar. Troll King Slayer (Cudlekinz) adds an arena
-  battle with a gold title and the credit Cudlekinz | Sklotopolis.
-  Silverlake sermons at Revival event (Opene/Sklotopolis) preserves the Revival
-  congregation after removing the source screenshot's interface. Death
-  (Red Leaf | Sklotopolis) uses a deep abyss, layered clouds and falling fragments.
-  Cathedral at Draynor Village (Spyrian, Infinity 6 server of Sklotopolis) shows
-  the exterior and interior consecutively. Horses looking so... (Heather)
-  shows two grey horses looking back at a third in a forest paddock.
-  Titles and source credits are on the images and preserved with the
-  embedded collection.
-- Choose a named screen or Random. Left-click the loading background to
-  advance without waiting for the timer. The cathedral views get 2.5 seconds
-  each and stay together. Selecting the cathedral by name holds on its interior
-  after the first transition. Other named scenes stay fixed. Random starts with a
-  never-shown or least-recently-shown usable image. Subsequent slides normally get
-  five seconds and exclude images
-  shown this loading session, then prefer those not shown on today's local date.
-  If needed, today's images return; after exhausting the session, its flags reset
-  and rotation continues. Reconnect begins a new loading session. The common
-  config stores each actual presentation's UTC timestamp and current-session
-  flag. Fixed selections are recorded too; discarded prefetch is never recorded.
-- Images decode asynchronously and load directly from the single Remastered
-  JAR. Settings are on the common local page and apply after a full restart.
-
-Existing screen preferences remain compatible. No separate image JAR or loose
-startup image directory is needed.
-
-Compact PNG artwork keeps source alpha and window opacity. The pin is
-256 x 234, the clock and compass layers are 256 x 256, and shared
-material tiles repeat at 128 x 128. Native frames, buttons and icon
-atlas geometry are preserved. Other PNGs use lossless compression.
-The Full HD loading images use baseline JPEG encoding.
-
-### Quick Turn
-
-Quick Turn 1.0.1 is integrated with a separate On/Off block in Remastered settings.
-The switch requires a complete client restart; disabled modules install no hooks.
-Cart/wagon, hitch, rider and particle presentation retain the original behavior.
-Native movement, collision, camera and outgoing packets remain under game control.
-Boats, ridden creatures, dragged carts and passenger-only seats are excluded.
-Legacy numeric tuning is read, while the Remastered switch owns startup enablement.
-The existing vqt status/on/off commands remain temporary session controls and are
-available in Keybinder with localized captions. Disable the standalone descriptor.
-
-### Connection Fix
-
-Connection Fix is on by default. When the server closes the TCP connection,
-Remastered sends that event through Wurm's normal disconnect handling. The
-Connection Fix switch takes effect after a complete client restart. If present,
-rename `mods/connectionfix.properties` to `connectionfix.properties.disabled`
-before starting the suite.
-
-## Validation and source
-
-The release build checks component regressions, native UI/input/layout probes,
-four-language layouts, geometry, resource bytes and activation isolation. It
-also runs fresh packaged shared-loader scenarios and the complete
-actual ModLoader lifecycle with all components enabled and all disabled.
-The SDK is pinned to high-res UI 0.4.15 and embedded exactly once, retaining
-font and component notices. The ZIP whitelist is checked against all three files.
-
-Each component has a README.remastered.md in its features directory with the
-same cumulative guide. This public repository contains documentation and the
-installation ZIP. Full project sources and development research remain local.
-Use this root guide for Remastered installation, settings and package contents.
-
-Sources, research, previews, experimental icon caches and disposable files are
-excluded from the installation ZIP. Required licence notices remain in the JAR.
-Live GPU rendering and server gameplay require manual verification in the game.
-
-
-## Interface compatibility
-
-Enabled Remastered interfaces take priority over overlapping SkloGraphics UI.
-SkloGraphics remains responsible for other interfaces and world rendering.
-Remastered ownership is checked with the supplied SkloGraphics in both hook
-orders using only the embedded Remastered UI. Native IDs, inventory
-models, chat history/input and server form answers are retained.
-
-K and the Skills menu open the Remastered skill browser. Build skill help opens
-the corresponding card. Rename forms, Journal entry pages, standalone Character,
-Equipment and the native Menu bar use the shared presentation. Mod-owned text
-supports English, Brazilian Portuguese, German and Russian. Original server
-content, player/item names and external Wiki text retain their original wording.
+</details>
