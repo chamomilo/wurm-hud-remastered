@@ -407,7 +407,7 @@ Need to let a friend through the gates? Open **Permissions**, review their indiv
 
 ## Keybinder
 
-**One key, many actions.** Point at a field and press **F**. Your rake comes out and you start farming. Want to harvest and replant too? Put the whole sequence on that key.
+**One key, many actions.** Point at a field and tap your farming key. Your rake comes out and you start farming. Want to harvest and replant too? Put the whole sequence on that key.
 
 Every sequence starts with your keypress. No scripts, no automated movement, no unattended play. **Just a simpler, smarter keybinder.**
 
@@ -430,9 +430,22 @@ Every sequence starts with your keypress. No scripts, no automated movement, no 
 
 **Use the mouse wheel.** Try scrolling to push and pull a piece of furniture, then hold Ctrl and scroll to turn it.
 
-**Smart Improve** picks the right tool or material for the next step each time you press the key. **Archaeology Identify** switches between brush and chisel for you.
+**Archaeology Identify** switches between brush and chisel for you.
 
 **Keep your shortcuts.** Import your Wurm binds, sort and edit them in game, and choose which ones to use for each character and server.
+
+</details>
+
+**Smart Improve.** Bind Smart Improve to **F**, hover over an item and press **F**. It finds the right tool or material on your toolbelt or in your inventory and uses it to improve the item. Need a different tool for the next step? Just press **F** again.
+
+<a name="hud-smart-improve"></a>
+
+<details>
+<summary><strong>Set up Smart Improve and choose where it looks for tools</strong></summary>
+
+In **Keybinder**, bind **Smart Improve** to **F** and set the target to **Hovered object**. Keep your pointer on the item. Each time you press the key, Smart Improve checks what the item needs for that step.
+
+With **First toolbelt, then inventory**, you can keep your favourite tools on your belt and leave the rest in your inventory. Prefer to use only the tools you’ve put on your belt? Choose **Take tools only from toolbelt**.
 
 </details>
 
