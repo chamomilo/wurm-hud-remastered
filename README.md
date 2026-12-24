@@ -8,11 +8,15 @@
 
 **Hello, Sklotopolis!**
 
-We’ll happily spend weeks digging a tunnel through a mountain. Five minutes digging through menus and we’re asking each other, *“Why the hell is this still so hard?”*
+We’ll happily spend weeks digging a tunnel through a mountain. After five minutes of digging through menus, we’re already asking each other, *“Why the hell is this still so hard?”*
 
-To the people who made Wurm, hats off. You gave us a world we still want to live in after all these years. Some of the windows, though, still look like someone went to lunch halfway through making them.
+Hats off to the people who made Wurm. You gave us a world we still want to live in after all these years. Some of the windows, though, still look like someone went out for lunch halfway through making them and never came back.
+
+Improving items without mods can be a bloody nightmare. Want to bind a few actions to one key? Ha! First you install Custom Actions. Then you learn your way around the console. It’s little things like these that get on our nerves every single day.
 
 We’re a few players here on **Sklotopolis**. We started **Wurm HUD Remastered** because we want to spend our evenings enjoying Wurm. Every time we trip over an old limitation or a half-finished feature, we ask what we wish the game would do for us right then.
+
+Sometimes it’s as simple as *“Why are all the wagons the same colour?”* Or *“I just made an entire suit of plate armour out of gold. Why is it grey?”*
 
 Left your wagon somewhere in the woods? Click the compass, pick your wagon and follow the line back. Hunting treasure? Read your Loot Map and the route to your next clue lights up on the ground. Wondering what a full Carbs bar actually does for you? Hover over it.
 
@@ -29,6 +33,8 @@ That’s what **Remastered** means to us. We rethink each job, add what’s miss
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/waypoint.png" alt="Full map of Novus with deed boundaries and a cyan navigation line from the white player arrow to East docks">
   <br><em>On Novus, follow the cyan line from the white arrow. Turn left at the crossroads, then right for the docks.</em>
 </p>
+
+<a name="hud-map"></a>
 
 <details>
 <summary><strong>Find a deed, set a waypoint and share a destination</strong></summary>
@@ -53,6 +59,8 @@ Just want a note on the map? Right-click a spot and give it a name.
   <br><em>Riding through Novus with the minimap turned to face the way you’re looking. The roads rotate, the labels stay level.</em>
 </p>
 
+<a name="hud-minimap"></a>
+
 <details>
 <summary><strong>Resize, rotate and see what’s under your cursor</strong></summary>
 
@@ -73,6 +81,8 @@ Switch between **Ground** and **Cave** at the bottom. Set a contour interval to 
   <br><em>Follow the yellow dashes across the field and into the woods.</em>
 </p>
 
+<a name="hud-waypoints"></a>
+
 <details>
 <summary><strong>Choose a marker, start navigation and set a welcome chime</strong></summary>
 
@@ -91,6 +101,8 @@ Set **Arrival radius** to 20 metres on your home waypoint and you’ll hear a we
   <br><em>Follow the orange line to your next reading. Each clue brings you closer to the dig.</em>
 </p>
 
+<a name="hud-loot-maps"></a>
+
 <details>
 <summary><strong>From the first reading to the final dig</strong></summary>
 
@@ -101,6 +113,8 @@ Once the game confirms the spot, the marker changes to a shovel. Use your shovel
 </details>
 
 **All your teleports in one place.** Heading home, travelling through a portal or joining a hunt? Open the **Teleport** tab, choose your destination and go. No console commands to remember.
+
+<a name="hud-teleports"></a>
 
 <details>
 <summary><strong>Choose a destination and check event times</strong></summary>
@@ -122,6 +136,8 @@ In **Events**, check when a teleport opens and closes in your own time zone. The
 
 **Animals and vehicles.** Can’t find your horse or remember where you left the cart? Set a waypoint and follow the navigation line back to it. You can also see which horses are hitched, branded or cared for.
 
+<a name="hud-animals-and-vehicles"></a>
+
 <details>
 <summary><strong>Track a cart or a horse</strong></summary>
 
@@ -141,6 +157,8 @@ Refresh the list and click **Track** to mark your horse or cart. Click **Nav** t
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/show-on-map.png" alt="The same stretch of road on the full map and minimap, with green horse dots, red wolf dots and blue stars for crates">
   <br><em>Full map on the left, minimap on the right. Here the green dots are horses, the red dots are wolves and the blue stars are crates.</em>
 </p>
+
+<a name="hud-nearby"></a>
 
 <details>
 <summary><strong>Choose what appears on your maps</strong></summary>
@@ -162,6 +180,8 @@ Want a heads-up while you travel? In **Creatures Highlight**, choose outline col
 
 **Tree Hunter and tile highlights.** Looking for a sprouting oak? Pick the species and growth stage, then see the matching trees around you. You can also spot ripe crops and ground your horse can’t cross.
 
+<a name="hud-tree-hunter"></a>
+
 <details>
 <summary><strong>Pick trees, bushes, harvests and meteorites</strong></summary>
 
@@ -179,6 +199,8 @@ In **Tiles Highlight**, switch on **Tree Hunter** and choose a colour. You can c
 
 **Archaeology.** Read your completed report with **Get direction** and the navigator starts automatically. Follow the line straight to your next clue and zero in on the cache faster.
 
+<a name="hud-archaeology"></a>
+
 <details>
 <summary><strong>Follow the trail from the report to the cache</strong></summary>
 
@@ -189,6 +211,8 @@ Each time you get a new direction, the same waypoint moves and the route updates
 ## High-res HUD
 
 **New interface.** All the Remastered windows share the same colours, fonts and controls. Make chat easier to read or turn your inventory almost transparent so you can see what’s happening behind it. Adjust the font size and opacity in each window and see the change instantly.
+
+<a name="hud-interface"></a>
 
 <details>
 <summary><strong>Adjust a window without leaving the game</strong></summary>
@@ -204,6 +228,8 @@ Click **−** or **+** to change the reading size one step at a time. Drag the g
 
 **Multi-language interface.** Enjoy the HUD in your own language. You’ve asked for **English, Brazilian Portuguese, German and Russian** so far. Missing yours? Just ask. We’d be happy to add it.
 
+<a name="hud-languages"></a>
+
 <details>
 <summary><strong>Switch languages while you play</strong></summary>
 
@@ -218,6 +244,8 @@ Open **Main menu → Wurm HUD Remastered** and choose your language in the first
   <br><em>Small pins for the bag and rope, bigger ones for the barrel and axe. You choose the size and position of each pin.</em>
 </p>
 
+<a name="hud-inventory"></a>
+
 <details>
 <summary><strong>Set up your own tool row</strong></summary>
 
@@ -228,6 +256,8 @@ Right-clicking still opens the item’s usual actions. Pins remember their size 
 </details>
 
 **Build Menu.** One clay bowl for yourself or a whole batch for the village? Pick what you want to make once. The new Build Menu finds the clay in your bags. Click **Build** for one bowl or choose a number to queue a batch.
+
+<a name="hud-build-menu"></a>
 
 <details>
 <summary><strong>Queue a batch or choose the next part of a big build</strong></summary>
@@ -251,6 +281,8 @@ For a bigger project, search recipes by name or material. Expand the knarr, find
 
 **Skills.** What do you actually gain from another ten points of Foraging? Open a skill card and compare what you can do now with what comes next.
 
+<a name="hud-skills"></a>
+
 <details>
 <summary><strong>Explore 138 illustrated skill, group and characteristic cards</strong></summary>
 
@@ -269,6 +301,8 @@ Press **K** and double-click a skill, or open its card from Build. Check action 
   <br><em>Two channels, two colours. You can follow both conversations without switching tabs.</em>
 </p>
 
+<a name="hud-chat"></a>
+
 <details>
 <summary><strong>Put only the channels you want on screen</strong></summary>
 
@@ -282,6 +316,8 @@ Right-click a chat tab and choose **Show on HUD**. Pick a colour for that channe
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/health.png" alt="Chamomilo’s in-game portrait beside the health, stamina, water, food, nutrition, sleep bonus and Favor bars">
   <br><em>Chamomilo on the road. While you’re riding, the Disembark button appears just below your gauges.</em>
 </p>
+
+<a name="hud-health-bar"></a>
 
 <details>
 <summary><strong>What does a full Carbs bar actually do?</strong></summary>
@@ -301,6 +337,8 @@ Click your portrait to change pose, use the wheel to zoom or right-click for dis
   <br><em>Two metres away and at full health. The little brass pin in the top right controls auto-hide.</em>
 </p>
 
+<a name="hud-select-bar"></a>
+
 <details>
 <summary><strong>Inspect a target, use quick actions and control auto-hide</strong></summary>
 
@@ -316,6 +354,8 @@ Move the pointer back over the bar to keep it open. The five seconds start again
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/fighting.png" alt="In-game fight against an aged raging troll with 72% health, an estimated 71% hit chance and a recommendation to attack from the left">
   <br><em>Against this troll, switching from right to left gives an estimated 7% better chance to hit. Green marks your stance and gold marks the recommendation.</em>
 </p>
+
+<a name="hud-fighting-hud"></a>
 
 <details>
 <summary><strong>Read the fight, find better ground and see what Focus adds</strong></summary>
@@ -334,6 +374,8 @@ Hover over a special move to see what it does, how long it takes to wind up and 
 
 **Postbox.** Before you pay for a parcel, look inside the backpack, open the little box inside it and check the enchants on the needle.
 
+<a name="hud-postbox"></a>
+
 <details>
 <summary><strong>Inspect a delivery before paying</strong></summary>
 
@@ -346,6 +388,8 @@ Right-click a working mailbox and choose **Postbox**. In Incoming, expand the pa
 </details>
 
 **Friends and permissions.** Keep your closest friends at the top of the list, see who’s around and on which server, answer friend requests and start a private chat, all in one window.
+
+<a name="hud-friends"></a>
 
 <details>
 <summary><strong>Organise your friends list, send a PM and manage access</strong></summary>
@@ -366,6 +410,8 @@ Need to let a friend through the gates? Open **Permissions**, review their indiv
 **One key, many actions.** Point at a field and press **F**. Your rake comes out and you start farming. Want to harvest and replant too? Put the whole sequence on that key.
 
 Every sequence starts with your keypress. No scripts, no automated movement, no unattended play. **Just a simpler, smarter keybinder.**
+
+<a name="hud-keybinder"></a>
 
 <details>
 <summary><strong>Capture actions, build a sequence or fit a whole menu on one key</strong></summary>
@@ -392,6 +438,8 @@ Every sequence starts with your keypress. No scripts, no automated movement, no 
 
 **Queue monitor.** Did that last Mine click count? See the running action and what’s waiting behind it, including the tool and target when known.
 
+<a name="hud-queue-monitor"></a>
+
 <details>
 <summary><strong>See how many actions actually fit</strong></summary>
 
@@ -408,6 +456,8 @@ The current action takes a slot. If you have room for eight actions, clicking fo
 
 **Reminders while you play.** Get a nudge to eat, drink, pray or spend your Favor when it fills up. Need to check the forge in ten minutes? Add a reminder of your own.
 
+<a name="hud-alarm-clock"></a>
+
 <details>
 <summary><strong>Set your own alarms and choose how they get your attention</strong></summary>
 
@@ -422,6 +472,8 @@ Pick a chime, a message in Events, an on-screen reminder or an animated clock. A
 </details>
 
 **Time lock.** Want to finish the roof in daylight? Keep the sky at noon on your screen while your clock and alarms keep real Wurm time.
+
+<a name="hud-time-lock"></a>
 
 <details>
 <summary><strong>Set the light for your own client</strong></summary>
@@ -443,6 +495,8 @@ Open Alarm Clock, set an hour and minute and enable **Lock time**. Hover over th
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/remastered-vs-original.png" alt="Original and Remastered icons for a backpack, mallet, pickaxe, sickle, great helm and compass">
   <br><em>Same six items at the same display size. Original Wurm icons above, Remastered icons below.</em>
 </p>
+
+<a name="hud-icons"></a>
 
 <details>
 <summary><strong>Recognise parts, materials and rare items</strong></summary>
@@ -469,6 +523,8 @@ It works for wood too. Build a wagon from lingonberry and the frame is deep red.
   <br><em>Birch</em>
 </p>
 
+<a name="hud-materials"></a>
+
 <details>
 <summary><strong>Compare the materials in your inventory</strong></summary>
 
@@ -482,6 +538,8 @@ There are colours for 14 metals and 26 kinds of wood. On supported equipment, fu
 </details>
 
 **Third Person View.** With **Orbit**, Wurm renders the world around the camera, wherever you fly it. Glide through a mine entrance, look around underground, swoop back into daylight and dive straight back in.
+
+<a name="hud-third-person"></a>
 
 <details>
 <summary><strong>Take the camera from the surface into a mine and back</strong></summary>
@@ -499,6 +557,8 @@ The camera adjusts around obstacles and remembers your view and zoom. With Keybi
   <br><em>Look at the driver’s bench. The whole wagon leans with the hillside.</em>
 </p>
 
+<a name="hud-quick-turn"></a>
+
 <details>
 <summary><strong>What changes when you drive</strong></summary>
 
@@ -515,6 +575,8 @@ The small cart keeps its usual stance. Underground, vehicles use their usual pos
   <br><em>A Day of Climbing · Original screenshot by FlpSilva, Sklotopolis</em>
 </p>
 
+<a name="hud-startup-screen"></a>
+
 <details>
 <summary><strong>Choose a favourite or let all 20 scenes rotate</strong></summary>
 
@@ -525,6 +587,8 @@ Pick a scene by name or choose **Random** to see a different view as Wurm loads.
 ## Connection Fix
 
 When the server closes the connection, Wurm shows its usual disconnect screen so you know it’s time to reconnect.
+
+<a name="hud-connection-fix"></a>
 
 <details>
 <summary><strong>When the fix applies</strong></summary>
@@ -557,6 +621,8 @@ If you use these mods for the jobs below, you can cross them off your download l
 - **Connection Fix** — See Wurm’s disconnect screen when the server closes the connection.
 
 **SkloGraphics compatibility.** Wurm HUD Remastered is fully compatible with SkloGraphics. Like the SkloGraphics camera and the Remastered minimap? Keep both. You can choose which mod handles each feature they share.
+
+<a name="hud-sklographics"></a>
 
 <details>
 <summary><strong>Choose your camera, map, minimap and inventory windows</strong></summary>
