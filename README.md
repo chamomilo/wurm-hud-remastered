@@ -169,12 +169,23 @@ Green means a peaceful species, red means an aggressive one and a blue star mark
 
 For loose items, search the **Objects / Items** tab. Choose **Add to monitor** to keep a filtered list handy while you play.
 
-Want a heads-up while you travel? In **Creatures Highlight**, choose outline colours and switch on **Auto-mark** for diseased animals, Champions or Uniques. Each match gets its own waypoint.
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/monitor.png" alt="Nearby horses and wolves listed by distance, with the closest horse marked">
   <br><em>The first horse is already marked. Choose Clear to stop tracking it.</em>
 </p>
+
+</details>
+
+**Animal Highlighter.** One sick horse in a field of fifty? Spot it in seconds. Open **Creatures Highlight**, choose **Diseased**, pick a colour and switch it on. Every diseased animal in sight gets a bright outline in your chosen colour.
+
+<a name="hud-animal-highlighter"></a>
+
+<details>
+<summary><strong>Highlight a specific animal by age or get a waypoint for each match</strong></summary>
+
+Looking for young horses? Select horses under **Exact animal**, choose **Young** under **Exact age** and link the two filters with **&**. Pick an outline colour, click **Apply color** and switch the rule **ON**. Now you can pick out the young horses at a glance.
+
+For **Diseased**, **Champion** and **Unique**, you can also turn on **Auto-mark**. Each matching creature gets its own waypoint as soon as it comes into range. Auto-mark works even with the outline switched off.
 
 </details>
 
