@@ -1,4 +1,4 @@
-# Wurm HUD Remastered 0.13.0
+# Wurm HUD Remastered 0.14.0
 
 <!-- sklotopolis-guide -->
 
@@ -73,6 +73,12 @@ Switch between **Ground** and **Cave** at the bottom. Set a contour interval to 
 </details>
 
 ## Waypointer
+
+**Water divining.** Use a pendulum as usual. Waypointer reads its English responses in Events. Blue tiles show possible springs on the surface, on received open cave floors and on Remastered maps. Red marks previous readings. Amber means the latest readings disagree with earlier ones. The temporary marker suggests where to take the next reading. A single possible tile still needs a check. Green means the server confirmed a spring.
+
+Open **Waypointer → General → Water divining** to turn the helper on or off. In the console, `wp water` shows progress and `wp water nav` starts navigation to the marker. `wp water undo` removes the last reading. `wp water reset` clears the search. Use `wp water range 10` for a server with material bonuses disabled, or `wp water range auto` to detect the material again. A range of 9, 10, 11 or 12 applies to new readings. The search follows you underground and ends after 15 minutes without a new reading, when you change characters or when you leave the server.
+
+Thanks to [Axeblade](https://github.com/axeblade346/WurmUnlimitedMods/tree/62327e57ea68adc30f200311f96c51c0b204e633/WaterDivining) for the idea and for investigating compatibility with SkloGraphics and bdew's Custom Actions. Axeblade credits Wurmpedia for pendulum clues and bdew for the compass example. Remastered uses its own search and rendering code.
 
 **Waypoints.** Found a good clay pit? Mark the spot where you’re standing or drop a waypoint anywhere on the map. Give the pit a shovel icon and your deed a little house. When it’s time to head home, pick the house and follow the moving line through the trees.
 
@@ -422,6 +428,8 @@ Need to let a friend through the gates? Open **Permissions**, review their indiv
 
 Every sequence starts with your keypress. No scripts, no automated movement, no unattended play. **Just a simpler, smarter keybinder.**
 
+When Keybinder creates your first bindings file, it adds 11 disabled examples from the mod, including the **Q** menu, **E** multi-key and **F** sprout sequence. Select your own tools and containers before enabling them. Updates keep your saved bindings and leave deleted examples out, even if you cleared the entire list.
+
 <a name="hud-keybinder"></a>
 
 <details>
@@ -644,7 +652,7 @@ If you use these mods for the jobs below, you can cross them off your download l
 - **TimeLock** — Keep daylight on your screen while the server clock keeps ticking.
 - **Connection Fix** — See Wurm’s disconnect screen when the server closes the connection.
 
-**SkloGraphics compatibility.** Wurm HUD Remastered is fully compatible with SkloGraphics. Like the SkloGraphics camera and the Remastered minimap? Keep both. You can choose which mod handles each feature they share.
+**SkloGraphics compatibility.** Like the SkloGraphics camera and the Remastered minimap? Keep both. You can choose which mod handles each feature they share. Release checks cover SkloGraphics 1.1.3 in both load orders. External windows still depend on the SkloGraphics options, window type and display mode.
 
 <a name="hud-sklographics"></a>
 
@@ -661,8 +669,16 @@ The inventory setting also covers chests and bags. Choosing Vanilla for the mini
 
 ## Documentation and release history
 
-Eleven selectable Wurm Unlimited client components in one installation, with one
+Ten selectable Wurm Unlimited client components in one installation, with one
 local settings page and one product version.
+
+When at least one component is enabled, Remastered skips the client's
+periodic `System.gc()` request in `World.tick` when it recognizes the original
+14,400-tick condition. Automatic memory collection and other explicit requests
+remain available. To restore the original timer for comparison, start the
+client with `-Dremastered.keepPeriodicGc=true` and restart after changing it.
+Waypointer reuses its road index when the downloaded file matches the
+currently loaded data for that world.
 
 <details>
 <summary><strong>Installation, settings and component reference</strong></summary>
@@ -697,7 +713,7 @@ The ZIP contains exactly three files:
     mods/wurm-hud-remastered.properties
     mods/wurm-hud-remastered/wurm-hud-remastered.jar
 
-One JAR contains all eleven components' code and their bundled resources.
+One JAR contains all ten components' code and their bundled resources.
 Resource activation follows each component's switch. Keep the existing
 `mods/wurm-hud-remastered/` directory during upgrades. The installer replaces
 only the loader descriptor and JAR in mods. Avatar2 remains a separate mod.
@@ -759,9 +775,10 @@ again, especially for a different character or server.
 ## Common settings and language
 
 Open Main menu > Wurm HUD Remastered or enter remastered settings in the console.
-The first row selects English, Brazilian Portuguese, German or Russian. Language
-changes apply immediately to the page and capable enabled components when the
-HUD is ready. Existing component-specific language coverage is preserved.
+The first row selects English, Brazilian Portuguese, German or Russian for the
+whole interface. All enabled modules use this choice, including hover hints.
+It is saved once and applied on the HUD thread. For the shared dictionary and
+layout checks, see [Interface translations](tools/localization/README.md).
 
 The **SkloGraphics compatibility** group selects the 3rd person view, map,
 minimap and inventory windows independently. Each defaults to **Remastered**. Choose
@@ -780,7 +797,7 @@ map. Full map access through M and the game menu follows the map selection.
 
 Shared client integration delivers server events to observers before display filters. Examine metadata is tied to its outgoing request, exact target and recipient; an unrelated vehicle response cannot modify a selected creature. Managed wheel bindings, camera zoom and map/portrait scrolling have explicit ownership. Module switches still require a full restart.
 
-Module switches, including Launcher compatibility, Quick Turn and Connection Fix, precede the
+Module switches, including Quick Turn and Connection Fix, precede the
 enabled components' settings.
 All modules default to enabled. Module switches apply after a complete client
 restart; a disabled module is not constructed and installs no hooks. Other
@@ -795,8 +812,8 @@ Each game installation has its own settings.
 On first use the shared file is imported from `~/.chamomilo/remastered.properties`
 if the destination is missing. Modules import missing legacy settings sections
 and copy their saved data once when enabled. New files take precedence. Old
-files stay untouched. Explicit custom data locations, native game files and
-the Sklo Launcher inbox retain their configured paths.
+files stay untouched. Explicit custom data locations and native game files
+retain their configured paths.
 
 Settings and language are local. With automatic updates enabled, Remastered
 checks GitHub for a new stable release at startup. Features such as Waypointer
@@ -1048,7 +1065,8 @@ Compared with the standalone baseline: [Startup Screen v0.5.2](https://github.co
 Illustrated 1920 x 1080 JPEG loading screens retain the native loading text,
 progress display and reconnect controls. Legacy 3840 x 2160 custom packs remain supported.
 
-- The twenty-image collection includes credited Sklotopolis scenes:
+- The 22 images include Northern Lights by Heather and Santa clause style wagon
+  by Axeblade, both from Sklotopolis. Other credited scenes include
   A Day of Climbing (FlpSilva), Avallone Docks (Encode), and A Fine Work (Mlemow),
   whose pinto horse looks into the dug pit, plus Need a brew ? (Wolfbane),
   showing a copper-still cellar. Troll King Slayer (Cudlekinz) adds an arena
@@ -1140,6 +1158,30 @@ content, player/item names and external Wiki text retain their original wording.
 
 <details>
 <summary><strong>Release history</strong></summary>
+
+## Changes in 0.14.0
+
+- Skill cards now show action comparisons, recipe choices and training
+  estimates in Overview. Status shows the effects of active bonuses, the
+  equipment you carry and the current target. Select an item to compare
+  enchantments and runes. The comparison leaves your equipment unchanged.
+- Compatibility checks cover SkloGraphics 1.1.3 in both load orders,
+  including the Interface menu and ground items in the crafting window.
+
+## Changes in 0.13.1
+
+- SkloGraphics 1.1.2 can install its external window hooks before the HUD
+  controllers link native window classes. Use windowed mode and enable modern
+  styling and external windows in SkloGraphics for supported windows.
+- The loading screen aligns the image credits below the progress bar and
+  removes the two SkloGraphics gradients on Remastered artwork.
+- Select Northern Lights by Heather or Santa clause style wagon by Axeblade
+  individually or as part of the random rotation.
+- The SkloGraphics emoji picker works in chat. Shift+Up and Shift+Down select
+  to the beginning and end of the field. Right-click a tab to unlock Events.
+- Native windows with delayed content receive their styling on first display.
+  The Timers menu and command toggle the same manager.
+- Loot Map hunting is a live setting beside the two independent map selectors.
 
 ## Changes in 0.13.0
 
@@ -1471,12 +1513,6 @@ Start Wurm from Steam and enter the game once.
 - Waypointer's Tiles Highlight tab places Tree Hunter in the right column and
   Meteors immediately below Harvestable areas on the left.
 
-## Changes in 0.8.3
-
-- Launcher synchronization waits for a loaded session before sending `/alts`
-  in Local with the native channel/message order. Manual `/alts` stays visible
-  and cancels automatic reply suppression.
-
 ## Changes in 0.8.2
 
 - Keybinder's Plant, Plant in center and Sow select planting material inside the
@@ -1525,8 +1561,7 @@ Start Wurm from Steam and enter the game once.
 - Name sorting in inventory/equipment and container windows ignores the native
   rarity prefix. Full names, rarity colours, grouping and numeric sorts remain
   intact; an ordinary custom name containing the word rare keeps that word.
-- The combined release also includes selectable Launcher compatibility and the
-  expanded skill research cards, formulas, conditions and localized Overviews.
+- The combined release also includes the expanded skill research cards, formulas, conditions and localized Overviews.
 - Go to sleep uses two direct YES/NO actions instead of radio choices and Send;
   each retains the original native question and answer handling.
 

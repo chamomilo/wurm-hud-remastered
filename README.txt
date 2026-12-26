@@ -1,9 +1,42 @@
-Wurm HUD Remastered 0.13.0
+Wurm HUD Remastered 0.14.0
 
-Eleven selectable Wurm Unlimited client components in one installation.
+Ten selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
 Portuguese, German and Russian. Player names, item names, enchantments and
 verbatim server messages retain the wording supplied by the game/server.
+
+When at least one component is enabled, Remastered skips the client's
+periodic System.gc() request in World.tick when it recognizes the original
+14,400-tick condition. Automatic memory collection and other explicit requests
+remain available. To restore the original timer for comparison, start the
+client with -Dremastered.keepPeriodicGc=true and restart after changing it.
+Waypointer reuses its road index when the downloaded file matches the
+currently loaded data for that world.
+
+CHANGED IN 0.14.0
+
+- Skill cards now show action comparisons, recipe choices and training
+  estimates in Overview. Status shows the effects of active bonuses, the
+  equipment you carry and the current target. Select an item to compare
+  enchantments and runes. The comparison leaves your equipment unchanged.
+- Compatibility checks cover SkloGraphics 1.1.3 in both load orders,
+  including the Interface menu and ground items in the crafting window.
+
+CHANGED IN 0.13.1
+
+- SkloGraphics 1.1.2 external window hooks can now install in either load order.
+  Use windowed mode with modern styling and external windows enabled in
+  SkloGraphics. Window eligibility still follows the selected interface.
+- Two new Sklotopolis loading screens are available in settings and rotation.
+  Northern Lights is by Heather and Santa clause style wagon is by Axeblade.
+  Credits stay below the SkloGraphics progress bar without its dark overlay.
+- Use the SkloGraphics emoji button in chat. Shift+Up and Shift+Down select
+  from the caret to the beginning or end of the field.
+- Right-click the Events tab to unlock the window. Delayed window contents
+  receive their styling on first display. Timers toggles the same manager
+  from the menu and the keyboard.
+- Turn off Loot Map hunting beside the map and minimap selectors in
+  SkloGraphics compatibility. Tracking changes immediately and keeps its data.
 
 CHANGED IN 0.13.0
 
@@ -384,13 +417,6 @@ to open their private chat. The + tab always follows the last conversation.
 In Waypointer's Tiles Highlight tab, Tree Hunter has its own right column and
 Meteors is directly beneath Harvestable areas on the left.
 
-CHANGED IN 0.8.3
-
-Launcher synchronization now sends /alts as the message in Local, using the native
-channel/message argument order. The request waits for a successfully loaded
-session. Manual /alts remains visible and cancels automatic reply suppression.
-The compatibility log records the actual request channel and recognized replies.
-
 CHANGED IN 0.8.2
 
 Keybinder Plant, Plant in center and Sow select material inside the configured
@@ -404,35 +430,6 @@ CHANGED IN 0.8.1
 Go to sleep uses direct YES/NO actions and the original native answer. The
 initial container planting fix covers native sprouts; 0.8.2 extends it to
 server-approved planting materials and Sow.
-
-CHANGED IN 0.8.0
-
-Launcher compatibility is a separately selectable module. After confirmed login
-it sends one quiet /alts request in the existing connection and exports the
-observed roster, Character Screen paperdoll image, current position, nearest
-known settlement, skills, owned inventory/equipment/container metadata and the
-observed map with a player arrow. No separate Steam login or character creation
-is performed. Servers without /alts return an explicit unavailable/no-response
-state. Unknown container contents and unknown settlements are not invented.
-
-Sklo Launcher 0.4.0 sets the export directory for its child client. For an ordinary
-client start the fallback is user-home/.sklolauncher/hud-inbox. JSON/PNG snapshots
-are local and include character identity and inventory data; they are not uploaded.
-Exports continue while the launcher is closed and are imported on its next start.
-Normal disconnect captures before session cleanup. Crashed sessions retain entry
-avatar/location/map and show no data for dumps. The next successfully loaded
-session of the same alt fills those dumps with explicit source attribution.
-Keep a manual backup of launcher data. Automatic snapshot pruning is not included.
-
-Manual verification:
-1. Install this ZIP manually and launch a known character from Sklo Launcher.
-2. Check that /alts does not echo; only its correlated reply is hidden. Other
-   chat, combat, skill and manual examine messages must remain visible.
-3. After login inspect the alt data browser: skills, items, equipment, containers,
-   avatar and observed map/heading. Unknown contents must not appear as empty.
-4. Move/turn, log out normally, reopen the launcher and compare the final snapshot.
-5. Check a different server and a server without /alts. Saved cards must survive.
-6. Disable Launcher synchronization, restart, and confirm no new exports/requests.
 
 MAP, STARTUP AND COMMON SETTINGS IN 0.8.0
 
@@ -458,7 +455,7 @@ mods/wurm-hud-remastered/remastered.properties. A module imports its old setting
 only when it has no records in that common file. Existing common records win;
 legacy files remain untouched and are no longer written. Waypoint and keybind
 data retain their separate files and custom paths. Map caches and explicit
-launcher/diagnostic exports remain data, not extra configuration files.
+diagnostic exports are stored separately from settings.
 
 Random startup screens begin with a never-shown or least-recently-shown usable
 image. Later five-second slides exclude the current session's shown images and
@@ -740,6 +737,22 @@ Remastered inventory windows require High-res HUD with inventory enabled.
 Remastered maps require Waypointer. Use the minimap console command to toggle
 the Remastered minimap with any full map.
 
+Water divining (Waypointer > General, enabled by default)
+Use a pendulum and wait for its English reply in Events. Blue tiles indicate
+possible springs. Red marks previous readings and amber warns of conflicting
+clues. The marker suggests a reading. Green means a confirmed spring.
+A failed reading excludes nothing. The assistant sends no actions.
+Use wp water for status, wp water nav to navigate, wp water undo to remove
+one reading or wp water reset to clear the search. Use wp water range 10
+for servers without material bonuses, or wp water range auto for detection.
+Ranges 9 to 12 affect new readings. Searches follow you into caves. They
+clear after 15 minutes without a new reading, on character changes and on
+disconnect.
+Thanks to Axeblade for Water Divining inspiration and compatibility reports
+for SkloGraphics and bdew's Custom Actions. His references include Wurmpedia
+for pendulum messages and bdew for the compass example. The Remastered
+implementation was written independently.
+
 Connection Fix is enabled by default. When the server closes the TCP
 connection, the client uses its normal disconnect handling. The switch is
 under Modules in Remastered settings.
@@ -766,9 +779,14 @@ mods/wurm-hud-remastered. Keybinder uses keybinder/ for bindings and account
 states. Waypointer uses waypointer/ for marks, maps, deeds and logs imported
 from wurm-waypointer-data and mods/wurm-waypointer. HUD data uses highres-hud/
 and combat-knowledge/. Performance captures go to diagnostics/.
-Current files win. Original files are left untouched. Custom data paths and
-the Sklo Launcher inbox stay in effect. Check your data before archiving old
+Current files win. Original files are left untouched. Custom data paths
+stay in effect. Check your data before archiving old
 folders, especially if a standalone mod still uses them.
+
+Keybinder adds 11 disabled examples when it creates a new bindings file.
+Choose your own tools and containers before enabling them. Updates keep
+your saved bindings and leave deleted examples out, even after you clear
+the entire list.
 
 Moving from standalone Keybinder
 
@@ -799,9 +817,8 @@ THE INCLUDED COMPONENTS
 - High-res Icons: the reviewed integrated item-icon pack.
 - Material Colors: the supported material palettes and masks; SkloGraphics
   retains unrelated lighting, shaders and world effects.
-- Startup Screen: the twenty-screen loading collection and credited artwork.
+- Startup Screen includes 22 loading screens with credits.
 - Quick Turn: responsive cart/wagon visual steering, hitch/rider/particle follow.
-- Launcher compatibility: integration with Sklo Launcher.
 - Connection Fix: native disconnect handling when the server closes the connection.
 
 Settings are on the local shared page. Default data stays under mods/wurm-hud-remastered.
@@ -906,7 +923,8 @@ A Day of Climbing (FlpSilva), Avallone Docks (Encode), A Fine Work (Mlemow),
 Need a brew ? (Wolfbane), Troll King Slayer (Cudlekinz | Sklotopolis),
 Death (Red Leaf | Sklotopolis), Silverlake sermons at Revival event
 (Opene/Sklotopolis), Cathedral at Draynor Village (Spyrian, Infinity 6 server
-of Sklotopolis) and Horses looking so... (Heather | Sklotopolis).
+of Sklotopolis), Horses looking so... and Northern Lights (Heather |
+Sklotopolis), and Santa clause style wagon (Axeblade | Sklotopolis).
 Compact terrain artwork comes from the user-supplied Thources Minimap 1.0.0
 reference archive. Its executable mod classes are not included.
 See the published component guides and embedded notices for original projects.
