@@ -1,4 +1,4 @@
-# Wurm HUD Remastered 0.14.0
+# Wurm HUD Remastered 0.14.1
 
 <!-- sklotopolis-guide -->
 
@@ -411,7 +411,7 @@ Right-click a working mailbox and choose **Postbox**. In Incoming, expand the pa
 <details>
 <summary><strong>Organise your friends list, send a PM and manage access</strong></summary>
 
-Right-click **Body** and choose **Manage → Friends**. Pin or sort friends, check their last known status and add a short note such as “Lent me the cart at the east gate”. Choose **PM**, type your first line and press Enter to continue in a private tab.
+In **Events**, open the **Friends** tab and click **Manage friends** below the list. You can also right-click **Body** and choose **Manage → Friends**. Pin or sort friends, check their last known status and add a short note such as “Lent me the cart at the east gate”. Choose **PM**, type your first line and press Enter to continue in a private tab.
 
 Need to let a friend through the gates? Open **Permissions**, review their individual rights and preview changes to several objects at once. Group access may be missing from the list. Removing a friend leaves existing permissions in place.
 
@@ -1006,28 +1006,19 @@ camera release. A legacy state.properties is read only to import missing camera 
 
 Compared with the standalone baseline: [High-res Icons v0.2.5](https://github.com/chamomilo/wurm-high-res-icons/releases/tag/v0.2.5).
 
-Detailed 32 x 32 runtime item icons retain material colours, animated rarity
-highlights and magic shimmer across supported item views.
+The catalogue supplies inventory, container, equipment, toolbelt and pin icons.
+The client keeps its native atlas. Shared cells require a matching name,
+template, model or other item metadata. Bare ambiguous IDs keep the native
+texture. Material masks and rarity styles work independently of the atlas.
 
-- The completed old and modern fishing collections add distinct rods, poles,
-  lines, hooks, landing net, reel components and assembled reels. Material masks
-  preserve cotton line, stone sinkers, leather grips and fixed fittings.
-- Finished tools and separate parts have matching artwork: mallet, hammer,
-  pickaxe, rake and shovel, with distinct wooden/metal shovel blades. The rake
-  uses six widely spaced teeth. Leatherworking knife and blade are separated
-  from cutlery; the stone chisel follows the metal stone-cutting tool.
-- Training equipment, weapons, ammunition and unfinished parts have additional
-  artwork, including different axe/maul sizes and heads. Sickle and blade follow
-  the curved game model and wrapped grip. Separate short-bow states are selected
-  only when the client supplies a distinguishing name or model marker.
-- Shared icons are resolved using confirmed names, models or standard weights.
-  Ambiguous renamed items and generic recipe labels keep the existing icon.
-- Runtime icons, mappings and masks are embedded under the module's own prefix
-  in the sole Remastered JAR. The module switch controls resource activation;
-  saved icon, material and effect settings remain compatible.
+Rare, Supreme and Fantastic use the same configured RGB values for native
+rarity text and the animated highlights. Glow, pulse and row backgrounds
+remain optional when item artwork is disabled. Magic shimmer animates the
+two dedicated sprites for magic water skins and Santa sacks. The effect
+can be toggled independently of rarity without loading an external pack.
 
-The runtime catalogue includes 3,502 reviewed artwork families (1,275 item and
-2,227 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,617 reviewed artwork families (1,275 item and
+2,342 world-object families), each at 64/32/16 px with the applicable material masks.
 Paintings share a framed landscape icon, and cargo variants use model information
 when the client supplies it.
 Food preparation names, named piles, fillets and fixed recipe results reuse
@@ -1158,6 +1149,16 @@ content, player/item names and external Wiki text retain their original wording.
 
 <details>
 <summary><strong>Release history</strong></summary>
+
+## Changes in 0.14.1
+
+- Skill cards now show elapsed action time for mining, digging, crafting
+  and other timed tasks. Next hour uses that time for continuous work.
+  Queuing delays and breaks between actions still count in Skill Tracker.
+- Better Farming keeps its per-tile timing. Foraging and milking apply
+  the initial timer adjustment once per action.
+- Item icons now use the embedded catalogue without the old replacement
+  pack. Waypointer and Keybinder work without the original reference mods.
 
 ## Changes in 0.14.0
 

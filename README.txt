@@ -1,4 +1,4 @@
-Wurm HUD Remastered 0.14.0
+Wurm HUD Remastered 0.14.1
 
 Ten selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
@@ -12,6 +12,16 @@ remain available. To restore the original timer for comparison, start the
 client with -Dremastered.keepPeriodicGc=true and restart after changing it.
 Waypointer reuses its road index when the downloaded file matches the
 currently loaded data for that world.
+
+CHANGED IN 0.14.1
+
+- Skill cards now show elapsed action time for mining, digging, crafting
+  and other timed tasks. Next hour uses that time for continuous work.
+  Queuing delays and breaks between actions still count in Skill Tracker.
+- Better Farming keeps its per-tile timing. Foraging and milking apply
+  the initial timer adjustment once per action.
+- Item icons now use the embedded catalogue without the old replacement
+  pack. Waypointer and Keybinder work without the original reference mods.
 
 CHANGED IN 0.14.0
 
