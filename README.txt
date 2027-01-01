@@ -1,4 +1,4 @@
-Wurm HUD Remastered 0.14.1
+Wurm HUD Remastered 0.14.2
 
 Ten selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
@@ -12,6 +12,13 @@ remain available. To restore the original timer for comparison, start the
 client with -Dremastered.keepPeriodicGc=true and restart after changing it.
 Waypointer reuses its road index when the downloaded file matches the
 currently loaded data for that world.
+
+CHANGED IN 0.14.2
+
+- High-res Icons adds artwork for 147 more icon slots, including 102
+  status effect icons.
+- Skill cards now show the same interactive action tables in Overview
+  and Actions. Recipe choices and material names have been corrected.
 
 CHANGED IN 0.14.1
 
@@ -715,6 +722,12 @@ can reject coins, unfinished items, locked/unavailable goods and other restricte
 contents. One batch has one recipient; use separate batches for other people.
 
 INSTALL OR UPDATE MANUALLY
+
+Upgrading from 0.10.4 or earlier? Install wurm-hud-remastered.zip manually
+once. These clients cannot fetch the current download automatically.
+From 0.10.9 onward, automatic updates use the same ZIP as manual installs.
+If you already updated through a compatibility download, enter the game once
+and restart with automatic updates enabled to finish the migration.
 
 Requires Wurm Unlimited, Java 8 and Ago's Client Mod Launcher.
 Download: https://github.com/chamomilo/wurm-hud-remastered/releases/latest

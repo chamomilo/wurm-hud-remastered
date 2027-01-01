@@ -1,4 +1,4 @@
-# Wurm HUD Remastered 0.14.1
+# Wurm HUD Remastered 0.14.2
 
 <!-- sklotopolis-guide -->
 
@@ -303,7 +303,7 @@ For a bigger project, search recipes by name or material. Expand the knarr, find
 <details>
 <summary><strong>Explore 138 illustrated skill, group and characteristic cards</strong></summary>
 
-Press **K** and double-click a skill, or open its card from Build. Check action times, estimated chances and factors affecting skill gain. Follow related skills, look up titles and read the Wiki tab without leaving Wurm.
+Press **K** and double-click a skill, or open its card from Build. Check action times, estimated chances and factors affecting skill gain. Follow related skills and look up titles in the card. The **Wiki** button at the bottom opens the full Wurmpedia article in your browser.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/chamomilo/wurm-hud-remastered/forum-media/02-foraging.png" alt="Foraging card with an illustration, current skill and quality limits for finds">
@@ -685,6 +685,12 @@ currently loaded data for that world.
 
 ## Install or update manually
 
+**Upgrading from 0.10.4 or earlier?** Install `wurm-hud-remastered.zip`
+manually once. These clients cannot fetch the current download automatically.
+From 0.10.9 onward, automatic updates use the same ZIP as manual installs.
+If you already updated through a compatibility download, enter the game once
+and restart with automatic updates enabled to finish the migration.
+
 Requires Wurm Unlimited, Java 8 and Ago's Client Mod Launcher. No server mod is
 required. Close the entire game client and WurmLauncher before installation.
 
@@ -1017,8 +1023,23 @@ remain optional when item artwork is disabled. Magic shimmer animates the
 two dedicated sprites for magic water skins and Santa sacks. The effect
 can be toggled independently of rarity without loading an external pack.
 
-The runtime catalogue includes 3,617 reviewed artwork families (1,275 item and
-2,342 world-object families), each at 64/32/16 px with the applicable material masks.
+The runtime catalogue includes 3,919 reviewed artwork families (1,307 items,
+2,403 world objects, 51 named atlas slots, 11 wound types, 102 status icons
+and 45 additional atlas cells), each at 64/32/16 px with the applicable masks.
+The 147 status definitions in `buff.xml` share 102 icon numbers. The native
+loader uses those numbers directly, preserving shared effects and their colours.
+Nine further symbols on the effects sheet and 36 cells on the object sheets
+have no confirmed use. They match only by number and introduce no item aliases.
+Body parts, inventory groups
+and ingredient categories use their own identities when they share an icon
+number. A lit torch, candle, lantern or oil lamp can use its dedicated cell
+or the ordinary cell with a matching lit state. Saved group pictograms take
+precedence over the default inventory and group artwork.
+The 55 bridge sections and 11 wound symbols use dedicated atlas cells across
+languages. The wooden abutment and crown have distinct silhouettes. Bridge
+combinations with the shared placeholder 60 keep their existing appearance.
+It covers the crafting hand, GM sign, lit and unlit wagoner campfires, 14 identified
+fragment materials and four fishing rods equipped with both a reel and line.
 Paintings share a framed landscape icon, and cargo variants use model information
 when the client supplies it.
 Food preparation names, named piles, fillets and fixed recipe results reuse
@@ -1149,6 +1170,13 @@ content, player/item names and external Wiki text retain their original wording.
 
 <details>
 <summary><strong>Release history</strong></summary>
+
+## Changes in 0.14.2
+
+- High-res Icons adds artwork for 147 more icon slots, including 102
+  status effect icons.
+- Skill cards now show the same interactive action tables in Overview
+  and Actions. Recipe choices and material names have been corrected.
 
 ## Changes in 0.14.1
 
