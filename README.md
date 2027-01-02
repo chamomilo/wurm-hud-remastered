@@ -1,4 +1,4 @@
-# Wurm HUD Remastered 0.14.2
+# Wurm HUD Remastered 0.14.3
 
 <!-- sklotopolis-guide -->
 
@@ -272,7 +272,7 @@ Right-clicking still opens the item’s usual actions. Pins remember their size 
 
 </details>
 
-**Build Menu.** One clay bowl for yourself or a whole batch for the village? Pick what you want to make once. The new Build Menu finds the clay in your bags. Click **Build** for one bowl or choose a number to queue a batch.
+**Build Menu.** One clay bowl for yourself or a whole batch for the village? Pick what you want to make once. The new Build Menu finds the clay in your bags. Click **Craft** for one bowl or choose a number to queue a batch.
 
 <a name="hud-build-menu"></a>
 
@@ -929,7 +929,7 @@ Healthbar, Select bar and Fighting HUD retain their native gameplay actions.
   a green inner outline, a clockwise travelling bright segment, a lower marker
   and a translucent face. Selecting another world object or inventory row clears
   this state; activating the item again by pin, inventory or hotkey restores it.
-- Repeated Build/Continue clicks and numbered Build queue buttons reserve exact
+- Repeated Craft/Continue clicks and numbered Build queue buttons reserve exact
   item IDs and required masses up to the character's action limit. A numbered
   batch is rejected as a whole if stock or free slots are insufficient. Tools
   remain reusable. Reservations survive intermediate results and appended
@@ -1023,9 +1023,23 @@ remain optional when item artwork is disabled. Magic shimmer animates the
 two dedicated sprites for magic water skins and Santa sacks. The effect
 can be toggled independently of rarity without loading an external pack.
 
-The runtime catalogue includes 3,919 reviewed artwork families (1,307 items,
-2,403 world objects, 51 named atlas slots, 11 wound types, 102 status icons
-and 45 additional atlas cells), each at 64/32/16 px with the applicable masks.
+The runtime catalogue includes 4,146 reviewed artwork families (1,342 items,
+2,403 world objects, 51 named atlas slots, 11 wound types, 102 status icons,
+45 additional stock atlas cells, 24 server pack cells, two Valrei markers and 166 direct interface drawings),
+each at 64/32/16 px with the applicable masks. The harvest almanac also uses
+128 px illustrations. The bridge planner, settlement plan and map keep their
+native control sizes. Both the map annotation picker and the SkloGraphics
+map use the same 30 markers when icon replacement is enabled.
+The map also recognises `map.start` and `map.battlecamp` when requested.
+The 24 extra `resource2` icons use the cell number when a model is unavailable.
+An identified model keeps its own artwork.
+All 1,425 stock item templates have artwork, including the 258 that originally
+used the question mark. The shared cell 60 stays available for unknown objects.
+Supply depots and rift plants with identical names use the matching world model.
+The target panel uses the blue crystal for the three rift devices that share
+a name and model. A known template ID still selects each device's own icon.
+Both generic unfinished items share the same drawing. Guard towers, garden
+gnomes, rift stones and crystals use the matching model variant.
 The 147 status definitions in `buff.xml` share 102 icon numbers. The native
 loader uses those numbers directly, preserving shared effects and their colours.
 Nine further symbols on the effects sheet and 36 cells on the object sheets
@@ -1170,6 +1184,19 @@ content, player/item names and external Wiki text retain their original wording.
 
 <details>
 <summary><strong>Release history</strong></summary>
+
+## Changes in 0.14.3
+
+- Moving large item selections takes less work while the client waits
+  for the server. Crafting panels reuse unchanged material and tool lists.
+- Waypointer looks up moving objects by ID and groups automatic marker
+  saves. Keybinder can find action targets without scanning every bag.
+- Opening the Skills list skips the full inventory scan. Skill cards
+  still use current equipment and item details.
+- Automatic camera and alarm saves and combat statistics updates use a
+  background writer. Each completed fight still gets its own archive.
+- Item icons, character equipment, chat, portraits and wagon drawbars
+  now create fewer temporary objects.
 
 ## Changes in 0.14.2
 

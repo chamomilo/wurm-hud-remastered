@@ -1,4 +1,4 @@
-Wurm HUD Remastered 0.14.2
+Wurm HUD Remastered 0.14.3
 
 Ten selectable Wurm Unlimited client components in one installation.
 No server mod is required. The interface supports English, Brazilian
@@ -12,6 +12,19 @@ remain available. To restore the original timer for comparison, start the
 client with -Dremastered.keepPeriodicGc=true and restart after changing it.
 Waypointer reuses its road index when the downloaded file matches the
 currently loaded data for that world.
+
+CHANGED IN 0.14.3
+
+- Moving large item selections takes less work while the client waits
+  for the server. Crafting panels reuse unchanged material and tool lists.
+- Waypointer looks up moving objects by ID and groups automatic marker
+  saves. Keybinder can find action targets without scanning every bag.
+- Opening the Skills list skips the full inventory scan. Skill cards
+  still use current equipment and item details.
+- Automatic camera and alarm saves and combat statistics updates use a
+  background writer. Each completed fight still gets its own archive.
+- Item icons, character equipment, chat, portraits and wagon drawbars
+  now create fewer temporary objects.
 
 CHANGED IN 0.14.2
 
